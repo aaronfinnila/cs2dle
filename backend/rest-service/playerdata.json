@@ -1,0 +1,4780 @@
+{
+  "schema_version": 1,
+  "complete": true,
+  "fetched_at": "2026-12-12T15:43:28.930143+00:00",
+  "vrs": {
+    "schema_version": 1,
+    "ranking_source": "Valve Regional Standings",
+    "standings_date": "2026-12-07",
+    "source_url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_global_2026_12_07.md",
+    "fetched_at": "2026-12-12T12:01:42.610398+00:00",
+    "teams": [
+      {
+        "rank": 1,
+        "name": "MOUZ",
+        "players": [
+          {
+            "name": "PR",
+            "liquipedia_page": "PR"
+          },
+          {
+            "name": "Spinx",
+            "liquipedia_page": "Spinx"
+          },
+          {
+            "name": "torzsi",
+            "liquipedia_page": "torzsi"
+          },
+          {
+            "name": "xelex",
+            "liquipedia_page": "xelex"
+          },
+          {
+            "name": "xertioN",
+            "liquipedia_page": "xertioN"
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "FURIA",
+        "players": [
+          {
+            "name": "FalleN",
+            "liquipedia_page": "FalleN"
+          },
+          {
+            "name": "KSCERATO",
+            "liquipedia_page": "KSCERATO"
+          },
+          {
+            "name": "molodoy",
+            "liquipedia_page": "molodoy"
+          },
+          {
+            "name": "YEKINDAR",
+            "liquipedia_page": "YEKINDAR"
+          },
+          {
+            "name": "yuurih",
+            "liquipedia_page": "yuurih"
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "Vitality",
+        "players": [
+          {
+            "name": "flameZ",
+            "liquipedia_page": "flameZ"
+          },
+          {
+            "name": "jL",
+            "liquipedia_page": "jL"
+          },
+          {
+            "name": "mezii",
+            "liquipedia_page": "mezii"
+          },
+          {
+            "name": "ropz",
+            "liquipedia_page": "ropz"
+          },
+          {
+            "name": "ZywOo",
+            "liquipedia_page": "ZywOo"
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "BETBOOM",
+        "players": [
+          {
+            "name": "Boombl4",
+            "liquipedia_page": "Boombl4"
+          },
+          {
+            "name": "d1Ledez",
+            "liquipedia_page": "d1Ledez"
+          },
+          {
+            "name": "Magnojez",
+            "liquipedia_page": "Magnojez"
+          },
+          {
+            "name": "S1ren",
+            "liquipedia_page": "S1ren"
+          },
+          {
+            "name": "zorte",
+            "liquipedia_page": "zorte"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "Spirit",
+        "players": [
+          {
+            "name": "donk",
+            "liquipedia_page": "donk"
+          },
+          {
+            "name": "magixx",
+            "liquipedia_page": "magixx"
+          },
+          {
+            "name": "sh1ro",
+            "liquipedia_page": "sh1ro"
+          },
+          {
+            "name": "tN1R",
+            "liquipedia_page": "tN1R"
+          },
+          {
+            "name": "zont1x",
+            "liquipedia_page": "zont1x"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "Aurora",
+        "players": [
+          {
+            "name": "Jimpphat",
+            "liquipedia_page": "Jimpphat"
+          },
+          {
+            "name": "kyxsan",
+            "liquipedia_page": "kyxsan"
+          },
+          {
+            "name": "Wicadia",
+            "liquipedia_page": "Wicadia"
+          },
+          {
+            "name": "woxic",
+            "liquipedia_page": "woxic"
+          },
+          {
+            "name": "XANTARES",
+            "liquipedia_page": "XANTARES"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "name": "Natus Vincere",
+        "players": [
+          {
+            "name": "Aleksib",
+            "liquipedia_page": "Aleksib"
+          },
+          {
+            "name": "b1t",
+            "liquipedia_page": "b1t"
+          },
+          {
+            "name": "iM",
+            "liquipedia_page": "iM"
+          },
+          {
+            "name": "makazze",
+            "liquipedia_page": "makazze"
+          },
+          {
+            "name": "w0nderful",
+            "liquipedia_page": "w0nderful"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "name": "Falcons",
+        "players": [
+          {
+            "name": "karrigan",
+            "liquipedia_page": "karrigan"
+          },
+          {
+            "name": "kyousuke",
+            "liquipedia_page": "kyousuke"
+          },
+          {
+            "name": "m0NESY",
+            "liquipedia_page": "m0NESY"
+          },
+          {
+            "name": "NiKo",
+            "liquipedia_page": "NiKo"
+          },
+          {
+            "name": "TeSeS",
+            "liquipedia_page": "TeSeS"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "name": "The MongolZ",
+        "players": [
+          {
+            "name": "910",
+            "liquipedia_page": "910"
+          },
+          {
+            "name": "bLitz",
+            "liquipedia_page": "bLitz"
+          },
+          {
+            "name": "cobrazera",
+            "liquipedia_page": "cobrazera"
+          },
+          {
+            "name": "nin9",
+            "liquipedia_page": "nin9"
+          },
+          {
+            "name": "Techno",
+            "liquipedia_page": "Techno"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "name": "FUT",
+        "players": [
+          {
+            "name": "dem0n",
+            "liquipedia_page": "dem0n"
+          },
+          {
+            "name": "dziugss",
+            "liquipedia_page": "dziugss"
+          },
+          {
+            "name": "Krabeni",
+            "liquipedia_page": "Krabeni"
+          },
+          {
+            "name": "SunPayus",
+            "liquipedia_page": "SunPayus"
+          },
+          {
+            "name": "xfl0ud",
+            "liquipedia_page": "xfl0ud"
+          }
+        ]
+      },
+      {
+        "rank": 11,
+        "name": "G2",
+        "players": [
+          {
+            "name": "HeavyGod",
+            "liquipedia_page": "HeavyGod"
+          },
+          {
+            "name": "huNter-",
+            "liquipedia_page": "huNter-"
+          },
+          {
+            "name": "MATYS",
+            "liquipedia_page": "Matys"
+          },
+          {
+            "name": "NertZ",
+            "liquipedia_page": "NertZ"
+          },
+          {
+            "name": "r1nkle",
+            "liquipedia_page": "r1nkle"
+          }
+        ]
+      },
+      {
+        "rank": 12,
+        "name": "Nemiga",
+        "players": [
+          {
+            "name": "KaiR0N-",
+            "liquipedia_page": "KaiR0N-"
+          },
+          {
+            "name": "khaN",
+            "liquipedia_page": "khaN"
+          },
+          {
+            "name": "robo",
+            "liquipedia_page": "robo"
+          },
+          {
+            "name": "syph0",
+            "liquipedia_page": "syph0"
+          },
+          {
+            "name": "Xant3r",
+            "liquipedia_page": "Xant3r"
+          }
+        ]
+      },
+      {
+        "rank": 13,
+        "name": "1win",
+        "players": [
+          {
+            "name": "ArtFr0st",
+            "liquipedia_page": "ArtFr0st"
+          },
+          {
+            "name": "Ax1Le",
+            "liquipedia_page": "Ax1Le"
+          },
+          {
+            "name": "BELCHONOKK",
+            "liquipedia_page": "BELCHONOKK"
+          },
+          {
+            "name": "fame",
+            "liquipedia_page": "fame"
+          },
+          {
+            "name": "nafany",
+            "liquipedia_page": "nafany"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "name": "Ninjas in Pyjamas",
+        "players": [
+          {
+            "name": "adamb",
+            "liquipedia_page": "adamb"
+          },
+          {
+            "name": "Krimbo",
+            "liquipedia_page": "Krimbo"
+          },
+          {
+            "name": "sjuush",
+            "liquipedia_page": "sjuush"
+          },
+          {
+            "name": "stavn",
+            "liquipedia_page": "stavn"
+          },
+          {
+            "name": "xKacpersky",
+            "liquipedia_page": "xKacpersky"
+          }
+        ]
+      },
+      {
+        "rank": 15,
+        "name": "PARIVISION",
+        "players": [
+          {
+            "name": "FL1T",
+            "liquipedia_page": "FL1T"
+          },
+          {
+            "name": "HObbit",
+            "liquipedia_page": "HObbit"
+          },
+          {
+            "name": "Jame",
+            "liquipedia_page": "Jame"
+          },
+          {
+            "name": "xiELO",
+            "liquipedia_page": "xiELO"
+          },
+          {
+            "name": "zweih",
+            "liquipedia_page": "zweih"
+          }
+        ]
+      },
+      {
+        "rank": 16,
+        "name": "Legacy",
+        "players": [
+          {
+            "name": "arT",
+            "liquipedia_page": "arT"
+          },
+          {
+            "name": "dumau",
+            "liquipedia_page": "dumau"
+          },
+          {
+            "name": "latto",
+            "liquipedia_page": "latto"
+          },
+          {
+            "name": "n1ssim",
+            "liquipedia_page": "n1ssim"
+          },
+          {
+            "name": "try",
+            "liquipedia_page": "try"
+          }
+        ]
+      },
+      {
+        "rank": 17,
+        "name": "Astralis",
+        "players": [
+          {
+            "name": "phzy",
+            "liquipedia_page": "phzy"
+          },
+          {
+            "name": "ryu",
+            "liquipedia_page": "ryu"
+          },
+          {
+            "name": "siuhy",
+            "liquipedia_page": "siuhy"
+          },
+          {
+            "name": "Staehr",
+            "liquipedia_page": "Staehr"
+          }
+        ]
+      },
+      {
+        "rank": 18,
+        "name": "100 Thieves",
+        "players": [
+          {
+            "name": "device",
+            "liquipedia_page": "device"
+          },
+          {
+            "name": "Gizmy",
+            "liquipedia_page": "Gizmy"
+          },
+          {
+            "name": "poiii",
+            "liquipedia_page": "poiii"
+          },
+          {
+            "name": "rain",
+            "liquipedia_page": "rain"
+          },
+          {
+            "name": "sirah",
+            "liquipedia_page": "sirah"
+          }
+        ]
+      },
+      {
+        "rank": 19,
+        "name": "Liquid",
+        "players": [
+          {
+            "name": "EliGE",
+            "liquipedia_page": "EliGE"
+          },
+          {
+            "name": "Jorko",
+            "liquipedia_page": "Jorko"
+          },
+          {
+            "name": "JT",
+            "liquipedia_page": "JT"
+          },
+          {
+            "name": "malbsMd",
+            "liquipedia_page": "malbsMd"
+          },
+          {
+            "name": "NAF",
+            "liquipedia_page": "NAF"
+          }
+        ]
+      },
+      {
+        "rank": 20,
+        "name": "BIG",
+        "players": [
+          {
+            "name": "blameF",
+            "liquipedia_page": "blameF"
+          },
+          {
+            "name": "faveN",
+            "liquipedia_page": "faveN"
+          },
+          {
+            "name": "gr1ks",
+            "liquipedia_page": "gr1ks"
+          },
+          {
+            "name": "JDC",
+            "liquipedia_page": "JDC"
+          },
+          {
+            "name": "tabseN",
+            "liquipedia_page": "tabseN"
+          }
+        ]
+      },
+      {
+        "rank": 21,
+        "name": "MIBR",
+        "players": [
+          {
+            "name": "insani",
+            "liquipedia_page": "insani"
+          },
+          {
+            "name": "LNZ",
+            "liquipedia_page": "LNZ"
+          },
+          {
+            "name": "nqz",
+            "liquipedia_page": "nqz"
+          },
+          {
+            "name": "tomaszin",
+            "liquipedia_page": "tomaszin"
+          },
+          {
+            "name": "venomzera",
+            "liquipedia_page": "venomzera"
+          }
+        ]
+      },
+      {
+        "rank": 22,
+        "name": "fnatic",
+        "players": [
+          {
+            "name": "cairne",
+            "liquipedia_page": "cairne"
+          },
+          {
+            "name": "fEAR",
+            "liquipedia_page": "Fear"
+          },
+          {
+            "name": "jackasmo",
+            "liquipedia_page": "jackasmo"
+          },
+          {
+            "name": "jambo",
+            "liquipedia_page": "jambo"
+          },
+          {
+            "name": "mazay",
+            "liquipedia_page": "mazay"
+          }
+        ]
+      },
+      {
+        "rank": 23,
+        "name": "B8",
+        "players": [
+          {
+            "name": "alex666",
+            "liquipedia_page": "alex666"
+          },
+          {
+            "name": "esenthial",
+            "liquipedia_page": "esenthial"
+          },
+          {
+            "name": "kensizor",
+            "liquipedia_page": "kensizor"
+          },
+          {
+            "name": "npl",
+            "liquipedia_page": "npl"
+          },
+          {
+            "name": "s1zzi",
+            "liquipedia_page": "s1zzi"
+          }
+        ]
+      },
+      {
+        "rank": 24,
+        "name": "HEROIC",
+        "players": [
+          {
+            "name": "Brollan",
+            "liquipedia_page": "Brollan"
+          },
+          {
+            "name": "Chr1zN",
+            "liquipedia_page": "Chr1zN"
+          },
+          {
+            "name": "MartinezSa",
+            "liquipedia_page": "MartinezSa"
+          },
+          {
+            "name": "nilo",
+            "liquipedia_page": "nilo"
+          },
+          {
+            "name": "susp",
+            "liquipedia_page": "susp"
+          }
+        ]
+      },
+      {
+        "rank": 25,
+        "name": "FlyQuest",
+        "players": [
+          {
+            "name": "aliStair",
+            "liquipedia_page": "aliStair"
+          },
+          {
+            "name": "INS",
+            "liquipedia_page": "INS"
+          },
+          {
+            "name": "jks",
+            "liquipedia_page": "jks"
+          },
+          {
+            "name": "nettik",
+            "liquipedia_page": "nettik"
+          },
+          {
+            "name": "Vexite",
+            "liquipedia_page": "Vexite"
+          }
+        ]
+      },
+      {
+        "rank": 26,
+        "name": "Eternal Fire",
+        "players": [
+          {
+            "name": "jottAAA",
+            "liquipedia_page": "jottAAA"
+          },
+          {
+            "name": "Kvem",
+            "liquipedia_page": "Kvem"
+          },
+          {
+            "name": "MisteM",
+            "liquipedia_page": "MisteM"
+          },
+          {
+            "name": "regali",
+            "liquipedia_page": "regali"
+          },
+          {
+            "name": "soulfly",
+            "liquipedia_page": "soulfly"
+          }
+        ]
+      },
+      {
+        "rank": 27,
+        "name": "HOTU",
+        "players": [
+          {
+            "name": "dwushka",
+            "liquipedia_page": "dwushka"
+          },
+          {
+            "name": "frontales",
+            "liquipedia_page": "frontales"
+          },
+          {
+            "name": "kade0",
+            "liquipedia_page": "kade0"
+          },
+          {
+            "name": "mizu",
+            "liquipedia_page": "mizu"
+          },
+          {
+            "name": "n0rb3r7",
+            "liquipedia_page": "n0rb3r7"
+          }
+        ]
+      },
+      {
+        "rank": 28,
+        "name": "M80",
+        "players": [
+          {
+            "name": "JBa",
+            "liquipedia_page": "JBa"
+          },
+          {
+            "name": "Lake",
+            "liquipedia_page": "Lake"
+          },
+          {
+            "name": "s1n",
+            "liquipedia_page": "s1n"
+          },
+          {
+            "name": "slaxz-",
+            "liquipedia_page": "slaxz-"
+          },
+          {
+            "name": "Swisher",
+            "liquipedia_page": "Swisher"
+          }
+        ]
+      },
+      {
+        "rank": 29,
+        "name": "SINNERS",
+        "players": [
+          {
+            "name": "beastik",
+            "liquipedia_page": "beastik"
+          },
+          {
+            "name": "kisserek",
+            "liquipedia_page": "kisserek"
+          },
+          {
+            "name": "MoDo",
+            "liquipedia_page": "MoDo"
+          },
+          {
+            "name": "SHOCK",
+            "liquipedia_page": "SHOCK"
+          },
+          {
+            "name": "stressarN",
+            "liquipedia_page": "stressarN"
+          }
+        ]
+      },
+      {
+        "rank": 30,
+        "name": "Luminosity",
+        "players": [
+          {
+            "name": "afro",
+            "liquipedia_page": "afro"
+          },
+          {
+            "name": "AZUWU",
+            "liquipedia_page": "AZUWU"
+          },
+          {
+            "name": "lux",
+            "liquipedia_page": "lux"
+          },
+          {
+            "name": "Rainwaker",
+            "liquipedia_page": "Rainwaker"
+          },
+          {
+            "name": "yxngstxr",
+            "liquipedia_page": "yxngstxr"
+          }
+        ]
+      }
+    ]
+  },
+  "players": [
+    {
+      "name": "PR",
+      "liquipedia_page": "PR",
+      "vrs_rank": 1,
+      "vrs_team": "MOUZ",
+      "country": "Czech Republic",
+      "birth_date": "2007-09-17",
+      "team": "MOUZ",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/34/PR_at_BLAST_Bounty_Summer_2026.jpg",
+      "team_history": [
+        "Inside Games Academy",
+        "GLORE",
+        "Dark Tigers",
+        "Cryptova",
+        "MOUZ NXT",
+        "GamerLegion",
+        "MOUZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/2/21/GamerLegion_2026_allmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Spinx",
+      "liquipedia_page": "Spinx",
+      "vrs_rank": 1,
+      "vrs_team": "MOUZ",
+      "country": "Israel",
+      "birth_date": "2000-09-13",
+      "team": "MOUZ",
+      "roles": "lurk",
+      "image": "https://liquipedia.net/commons/images/e/e3/Spinx_at_IEM_Rio_2026.jpg",
+      "team_history": [
+        "NOM-Gaming",
+        "Tikitakan",
+        "c0ntact Gaming",
+        "ENCE",
+        "Team Vitality",
+        "MOUZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/ba/ENCE_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "torzsi",
+      "liquipedia_page": "Torzsi",
+      "vrs_rank": 1,
+      "vrs_team": "MOUZ",
+      "country": "Hungary",
+      "birth_date": "2002-05-17",
+      "team": "MOUZ",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/f/f1/Torzsi_at_IEM_Rio_2026.jpg",
+      "team_history": [
+        "HyperioN e-Sports",
+        "HoP eSport",
+        "GAMERZONE.gg",
+        "Salamander",
+        "Budapest Five",
+        "MOUZ NXT",
+        "MOUZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/d6/Budapest_Five_full_lightmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "xelex",
+      "liquipedia_page": "Xelex",
+      "vrs_rank": 1,
+      "vrs_team": "MOUZ",
+      "country": "Hungary",
+      "birth_date": "2008-06-03",
+      "team": "MOUZ",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/6/60/Xelex_at_PGL_Astana_2026.jpg",
+      "team_history": [
+        "MOUZ NXT",
+        "MOUZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "xertioN",
+      "liquipedia_page": "XertioN",
+      "vrs_rank": 1,
+      "vrs_team": "MOUZ",
+      "country": "Israel",
+      "birth_date": "2004-07-22",
+      "team": "MOUZ",
+      "roles": "igl, entry",
+      "image": "https://liquipedia.net/commons/images/b/b4/XertioN_at_IEM_Krakow_2026.jpg",
+      "team_history": [
+        "KPI Gaming",
+        "OompaLoompa",
+        "MOUZ NXT",
+        "MOUZ"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "FalleN",
+      "liquipedia_page": "FalleN",
+      "vrs_rank": 2,
+      "vrs_team": "FURIA",
+      "country": "Brazil",
+      "birth_date": "1991-05-30",
+      "team": "FURIA",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/1/14/FalleN_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "crashers",
+        "Soldats",
+        "crashers",
+        "5Kings.br",
+        "crashers",
+        "FireGamers",
+        "compLexity Gaming",
+        "FireGamers",
+        "Mandic",
+        "semXorah",
+        "playArt",
+        "Soldats",
+        "NETFIRE Gaming",
+        "vsONE",
+        "TargeTDown",
+        "TD.coL",
+        "Team TD",
+        "playArt",
+        "ProGaming.TD",
+        "KaBuM! e-Sports",
+        "Games Academy",
+        "KaBuM! e-Sports",
+        "KaBuM.TD",
+        "Keyd Stars",
+        "ex-Keyd Stars",
+        "Luminosity Gaming",
+        "SK Gaming",
+        "Yeah Gaming",
+        "MIBR",
+        "Team Liquid",
+        "Last Dance",
+        "Imperial Esports",
+        "FURIA"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/8/82/Imperial_Esports_2025_allmode.png",
+        "https://liquipedia.net/commons/images/b/bd/FURIA_Esports_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "KSCERATO",
+      "liquipedia_page": "KSCERATO",
+      "vrs_rank": 2,
+      "vrs_team": "FURIA",
+      "country": "Brazil",
+      "birth_date": "1999-09-12",
+      "team": "FURIA",
+      "roles": "lurk",
+      "image": "https://liquipedia.net/commons/images/e/ef/KSCERATO_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Army5 Gaming",
+        "ex-Army5 Gaming",
+        "Influxo Gaming",
+        "MAD Gaming",
+        "Army5 Gaming",
+        "SulKings Gaming",
+        "GATHERS eSports",
+        "ProGaming Esports",
+        "ex-Gade Gaming",
+        "Dai Dai Gaming",
+        "FURIA Academy",
+        "FURIA"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/df/Dai_Dai_Gaming_allmode.png",
+        "https://liquipedia.net/commons/images/8/83/FURIA_Academy_allmode.png",
+        "https://liquipedia.net/commons/images/b/bd/FURIA_Esports_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "molodoy",
+      "liquipedia_page": "Molodoy",
+      "vrs_rank": 2,
+      "vrs_team": "FURIA",
+      "country": "Kazakhstan",
+      "birth_date": "2005-01-10",
+      "team": "FURIA",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/4/48/Molodoy_at_IEM_Krak%C3%B3w_2026.jpg",
+      "team_history": [
+        "ALLINNERS",
+        "DMS",
+        "AMKAL ESPORTS",
+        "FURIA"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/4a/AMKAL_ESPORTS_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/b/bd/FURIA_Esports_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "YEKINDAR",
+      "liquipedia_page": "YEKINDAR",
+      "vrs_rank": 2,
+      "vrs_team": "FURIA",
+      "country": "Latvia",
+      "birth_date": "1999-10-04",
+      "team": "FURIA",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/5/50/YEKINDAR_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Elements Pro Gaming",
+        "pro100",
+        "Virtus.pro",
+        "Team Liquid",
+        "FURIA"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c0/Virtus.pro_2019_allmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/bd/FURIA_Esports_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "yuurih",
+      "liquipedia_page": "Yuurih",
+      "vrs_rank": 2,
+      "vrs_team": "FURIA",
+      "country": "Brazil",
+      "birth_date": "1999-12-22",
+      "team": "FURIA",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/1/17/Yuurih_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "rampageKillers",
+        "Black Dragons e-Sports",
+        "Keyd Stars",
+        "INTZ eSports",
+        "Keyd Stars",
+        "INTZ eSports",
+        "Virtue Gaming",
+        "FURIA"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/bf/INTZ_2019_allmode.png",
+        "https://liquipedia.net/commons/images/f/f3/Virtue_Gaming.png",
+        "https://liquipedia.net/commons/images/b/bd/FURIA_Esports_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "flameZ",
+      "liquipedia_page": "FlameZ",
+      "vrs_rank": 3,
+      "vrs_team": "Vitality",
+      "country": "Israel",
+      "birth_date": "2003-06-22",
+      "team": "Team Vitality",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/2/29/FlameZ_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "exDT",
+        "coREA",
+        "Team Finest",
+        "Adaptation",
+        "Endpoint",
+        "OG",
+        "Team Vitality"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/da/Endpoint_2020_full_lightmode.png",
+        null,
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "jL",
+      "liquipedia_page": "JL",
+      "vrs_rank": 3,
+      "vrs_team": "Vitality",
+      "country": "Lithuania",
+      "birth_date": "1999-09-29",
+      "team": "Vitality",
+      "roles": "lurk",
+      "image": "https://liquipedia.net/commons/images/e/e1/JL_at_BLAST_Open_Fall_2026.jpg",
+      "team_history": [
+        "selectah!",
+        "MAD Lions",
+        "Apeks",
+        "Natus Vincere",
+        "MOUZ",
+        "Vitality"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "mezii",
+      "liquipedia_page": "Mezii",
+      "vrs_rank": 3,
+      "vrs_team": "Vitality",
+      "country": "United Kingdom",
+      "birth_date": "1998-10-15",
+      "team": "Team Vitality",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/ca/Mezii_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Dog Gaming",
+        "Team XENEX",
+        "Orgles5",
+        "London Esports",
+        "Vexed Gaming",
+        "GamerLegion",
+        "Cloud9",
+        "Endpoint",
+        "Fnatic",
+        "Team Vitality"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/da/Endpoint_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "ropz",
+      "liquipedia_page": "Ropz",
+      "vrs_rank": 3,
+      "vrs_team": "Vitality",
+      "country": "Estonia",
+      "birth_date": "1999-12-22",
+      "team": "Team Vitality",
+      "roles": "lurk",
+      "image": "https://liquipedia.net/commons/images/f/f4/Ropz_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "OnlineBOTS",
+        "AWTR",
+        "mousesports",
+        "MOUZ",
+        "FaZe Clan",
+        "Team Vitality"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/0/04/FaZe_Esports_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "ZywOo",
+      "liquipedia_page": "ZywOo",
+      "vrs_rank": 3,
+      "vrs_team": "Vitality",
+      "country": "France",
+      "birth_date": "2000-11-09",
+      "team": "Team Vitality",
+      "roles": "awp,rifle",
+      "image": "https://liquipedia.net/commons/images/2/2b/ZywOo_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "dizLown",
+        "nevermind",
+        "E-Corp Bumpers",
+        "WySix Team",
+        "against All authority",
+        "Team Vitality"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/bf/WySix_darkmode.png",
+        "https://liquipedia.net/commons/images/7/7a/Against_All_authority_allmode.png",
+        "https://liquipedia.net/commons/images/5/52/Team_Vitality_2026_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Boombl4",
+      "liquipedia_page": "Boombl4",
+      "vrs_rank": 4,
+      "vrs_team": "BETBOOM",
+      "country": "Russia",
+      "birth_date": "1998-12-20",
+      "team": "BetBoom Team",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/0/03/Boombl4_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Elements Pro Gaming",
+        "Quantum Bellator Fire",
+        "Winstrike Team",
+        "Natus Vincere",
+        "1win",
+        "Cloud9",
+        "BetBoom Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png",
+        "https://liquipedia.net/commons/images/a/a2/Cloud9_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "d1Ledez",
+      "liquipedia_page": "D1Ledez",
+      "vrs_rank": 4,
+      "vrs_team": "BETBOOM",
+      "country": "Russia",
+      "birth_date": "2003-07-03",
+      "team": "BetBoom Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/1/12/D1Ledez_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Hard Legion Esports",
+        "S-Gaming",
+        "MORGENSHTERN",
+        "BEZ ZP",
+        "Team Singularity",
+        "9Pandas",
+        "BetBoom Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/f5/Team_Singularity_2022_lightmode.png",
+        "https://liquipedia.net/commons/images/a/a5/9Pandas_CS_2023_allmode.png",
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Magnojez",
+      "liquipedia_page": "Magnojez",
+      "vrs_rank": 4,
+      "vrs_team": "BETBOOM",
+      "country": "Russia",
+      "birth_date": "2004-10-14",
+      "team": "BetBoom Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/a/a9/Magnojez_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Websterz",
+        "K23",
+        "Team Spirit Academy",
+        "BetBoom Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/50/K23_2020_lightmode.png",
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "S1ren",
+      "liquipedia_page": "S1ren",
+      "vrs_rank": 4,
+      "vrs_team": "BETBOOM",
+      "country": "Russia",
+      "birth_date": "2002-07-16",
+      "team": "BetBoom Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/0/0f/S1ren_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "HaMoPeDe",
+        "Insilio",
+        "Team Spirit Academy",
+        "Team Spirit",
+        "BetBoom Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "zorte",
+      "liquipedia_page": "Zorte",
+      "vrs_rank": 4,
+      "vrs_team": "BETBOOM",
+      "country": "Russia",
+      "birth_date": "1998-05-27",
+      "team": "BetBoom Team",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/4/40/Zorte_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Atlants Gaming",
+        "Underdogs (Russian team)",
+        "Atlants Gaming",
+        "Team Unique",
+        "Ethereal (Russian team)",
+        "ex-Ethereal",
+        "FORZE Esports",
+        "BetBoom Team",
+        "TDK",
+        "BetBoom Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "donk",
+      "liquipedia_page": "Donk",
+      "vrs_rank": 5,
+      "vrs_team": "Spirit",
+      "country": "Russia",
+      "birth_date": "2007-01-25",
+      "team": "Team Spirit",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/a/a5/Donk_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Team Spirit Academy",
+        "Team Spirit"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "magixx",
+      "liquipedia_page": "Magixx",
+      "vrs_rank": 5,
+      "vrs_team": "Spirit",
+      "country": "Russia",
+      "birth_date": "2003-06-03",
+      "team": "Team Spirit",
+      "roles": "igl",
+      "image": "https://liquipedia.net/commons/images/e/e3/Magixx_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "ESPADA",
+        "Team Spirit"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/66/Espada_allmode_full.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "sh1ro",
+      "liquipedia_page": "Sh1ro",
+      "vrs_rank": 5,
+      "vrs_team": "Spirit",
+      "country": "Russia",
+      "birth_date": "2001-07-15",
+      "team": "Team Spirit",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/2/26/Sh1ro_at_IEM_Rio_2026.jpg",
+      "team_history": [
+        "team7",
+        "FLuffy Gangsters",
+        "Vyalie Pitoni",
+        "Gambit Youngsters",
+        "Gambit Esports",
+        "Cloud9",
+        "Team Spirit"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/fa/Gambit_Esports_2020_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a2/Cloud9_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "tN1R",
+      "liquipedia_page": "TN1R",
+      "vrs_rank": 5,
+      "vrs_team": "Spirit",
+      "country": "Belarus",
+      "birth_date": "2001-02-14",
+      "team": "Team Spirit",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/c8/TN1R_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Zorka",
+        "forZe School",
+        "Save's eSports",
+        "River Family",
+        "NEWBELARUS",
+        "PLATOON Alpha",
+        "GoodJob",
+        "Websterz",
+        "FORZE Esports",
+        "GUN5 Esports",
+        "HEROIC",
+        "Team Spirit"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/GUN5_Esports_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "zont1x",
+      "liquipedia_page": "Zont1x",
+      "vrs_rank": 5,
+      "vrs_team": "Spirit",
+      "country": "Ukraine",
+      "birth_date": "2005-07-20",
+      "team": "Team Spirit",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/2/24/Zont1x_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "Marlian eSports",
+        "Team Spirit Academy",
+        "Team Spirit"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Jimpphat",
+      "liquipedia_page": "Jimpphat",
+      "vrs_rank": 6,
+      "vrs_team": "Aurora",
+      "country": "Finland",
+      "birth_date": "2006-09-09",
+      "team": "Aurora Gaming",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/7/7d/Jimpphat_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "team_history": [
+        "IQUE.gg",
+        "NYYRIKKI Esports",
+        "SJ",
+        "Conquer Gaming",
+        "MOUZ NXT",
+        "MOUZ",
+        "Aurora Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "kyxsan",
+      "liquipedia_page": "Kyxsan",
+      "vrs_rank": 6,
+      "vrs_team": "Aurora",
+      "country": "North Macedonia",
+      "birth_date": "2000-05-26",
+      "team": "Aurora Gaming",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/5/58/Kyxsan_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "team_history": [
+        "QSKE Gaming",
+        "Good_Game (Macedonian team)",
+        "AIRLYA",
+        "BLUEJAYS",
+        "Apeks",
+        "HEROIC",
+        "Team Falcons",
+        "Aurora Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Wicadia",
+      "liquipedia_page": "Wicadia",
+      "vrs_rank": 6,
+      "vrs_team": "Aurora",
+      "country": "Turkey",
+      "birth_date": "2005-03-04",
+      "team": "Aurora Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/cf/Wicadia_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "OtherSide Esports",
+        "Real Winner Company",
+        "Eternal Fire Academy",
+        "SMOAD",
+        "The Chosen Few",
+        "Eternal Fire Academy",
+        "Eternal Fire",
+        "Aurora Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "woxic",
+      "liquipedia_page": "Woxic",
+      "vrs_rank": 6,
+      "vrs_team": "Aurora",
+      "country": "Turkey",
+      "birth_date": "1998-09-02",
+      "team": "Aurora Gaming",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/4/49/Woxic_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Hardware Arena",
+        "ANT",
+        "Team11",
+        "Death Trap e-Sports",
+        "Dark Passage",
+        "ex-Dark Passage",
+        "Gux & Friends",
+        "HellRaisers",
+        "mousesports",
+        "Cloud9",
+        "Eternal Fire",
+        "Aurora Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a2/Cloud9_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "XANTARES",
+      "liquipedia_page": "XANTARES",
+      "vrs_rank": 6,
+      "vrs_team": "Aurora",
+      "country": "Turkey",
+      "birth_date": "1995-08-07",
+      "team": "Aurora Gaming",
+      "roles": "entryfragger",
+      "image": "https://liquipedia.net/commons/images/d/d5/XANTARES_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Space Soldiers",
+        "BIG",
+        "Eternal Fire",
+        "Aurora Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Aleksib",
+      "liquipedia_page": "Aleksib",
+      "vrs_rank": 7,
+      "vrs_team": "Natus Vincere",
+      "country": "Finland",
+      "birth_date": "1997-03-30",
+      "team": "Natus Vincere",
+      "roles": "igl",
+      "image": "https://liquipedia.net/commons/images/2/26/Aleksib_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Recursive eSports",
+        "No.Identity",
+        "SkitLite Gaming",
+        "Findictus",
+        "ENCE eSports",
+        "ENCORE",
+        "HAVU Gaming",
+        "ENCE",
+        "OG",
+        "G2 Esports",
+        "Ninjas in Pyjamas",
+        "Natus Vincere"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "b1t",
+      "liquipedia_page": "B1t",
+      "vrs_rank": 7,
+      "vrs_team": "Natus Vincere",
+      "country": "Ukraine",
+      "birth_date": "2003-01-05",
+      "team": "Natus Vincere",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/2/2e/B1t_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Natus Vincere Junior",
+        "Natus Vincere"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "iM",
+      "liquipedia_page": "IM",
+      "vrs_rank": 7,
+      "vrs_team": "Natus Vincere",
+      "country": "Romania",
+      "birth_date": "1999-07-29",
+      "team": "Natus Vincere",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/8/8b/IM_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Nexus Gaming",
+        "SinnerS Gaming",
+        "Nexus Gaming",
+        "GamerLegion",
+        "Natus Vincere"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/1/1e/Nexus_Gaming_2020_allmode.png",
+        "https://liquipedia.net/commons/images/2/21/GamerLegion_2026_allmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "makazze",
+      "liquipedia_page": "Makazze",
+      "vrs_rank": 7,
+      "vrs_team": "Natus Vincere",
+      "country": "Kosovo",
+      "birth_date": "2006-12-21",
+      "team": "Natus Vincere",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/7/7b/Makazze_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "KS-",
+        "Natus Vincere Junior",
+        "Natus Vincere"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/86/ILLYRIANS_2023_allmode.png",
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "w0nderful",
+      "liquipedia_page": "W0nderful",
+      "vrs_rank": 7,
+      "vrs_team": "Natus Vincere",
+      "country": "Ukraine",
+      "birth_date": "2004-12-14",
+      "team": "Natus Vincere",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/9/9e/W0nderful_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "MAJESTY",
+        "Project X",
+        "Trasko Esports",
+        "HellRaisers",
+        "Team Spirit",
+        "Sprout",
+        "Natus Vincere"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png",
+        "https://liquipedia.net/commons/images/6/67/Sprout_full_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "karrigan",
+      "liquipedia_page": "Karrigan",
+      "vrs_rank": 8,
+      "vrs_team": "Falcons",
+      "country": "Denmark",
+      "birth_date": "1990-04-14",
+      "team": "Team Falcons",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/e/e7/Karrigan_at_PGL_Astana_2026.jpg",
+      "team_history": [
+        "Volt-Gaming",
+        "wooSai.dk",
+        "DSRack",
+        "Spirit of Amiga",
+        "Full-Gaming",
+        "mousesports",
+        "Fnatic",
+        "mousesports",
+        "Fnatic",
+        "Playing Ducks",
+        "n!faculty",
+        "Reason Gaming",
+        "LeftoverZ",
+        "Copenhagen Wolves",
+        "Team Dignitas",
+        "Team SoloMid",
+        "? (Danish team)",
+        "Astralis",
+        "FaZe Clan",
+        "Team Envy",
+        "mousesports",
+        "FaZe Clan",
+        "Team Falcons"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/0/04/FaZe_Esports_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "kyousuke",
+      "liquipedia_page": "Kyousuke",
+      "vrs_rank": 8,
+      "vrs_team": "Falcons",
+      "country": "Russia",
+      "birth_date": "2008-01-30",
+      "team": "Team Falcons",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/6/6d/Kyousuke_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Team Spirit Academy",
+        "Team Falcons"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "m0NESY",
+      "liquipedia_page": "M0NESY",
+      "vrs_rank": 8,
+      "vrs_team": "Falcons",
+      "country": "Russia",
+      "birth_date": "2005-05-01",
+      "team": "Team Falcons",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/8/81/M0NESY_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "NewBALLS",
+        "S-Gaming",
+        "Natus Vincere Junior",
+        "Natus Vincere Youth",
+        "Natus Vincere Junior",
+        "G2 Esports",
+        "Team Falcons"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "NiKo",
+      "liquipedia_page": "NiKo",
+      "vrs_rank": 8,
+      "vrs_team": "Falcons",
+      "country": "Bosnia and Herzegovina",
+      "birth_date": "1997-02-16",
+      "team": "Team Falcons",
+      "roles": "igl, entry",
+      "image": "https://liquipedia.net/commons/images/1/19/NiKo_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "FullProof",
+        "eu4ia (Bosnian team)",
+        "neWave",
+        "maksnet",
+        "DEFUSE.maksnet",
+        "iNation",
+        "myDGB",
+        "iNation",
+        "e-Sports.rs",
+        "iNation",
+        "Team Refuse",
+        "iNation",
+        "GamePub",
+        "aimface",
+        "iNation",
+        "mousesports",
+        "FaZe Clan",
+        "G2 Esports",
+        "Team Falcons"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/04/FaZe_Esports_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "TeSeS",
+      "liquipedia_page": "TeSeS",
+      "vrs_rank": 8,
+      "vrs_team": "Falcons",
+      "country": "Denmark",
+      "birth_date": "2000-12-12",
+      "team": "Team Falcons",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/f/fe/TeSeS_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "UNBOUND",
+        "Reason Gaming.dk",
+        "GoldenGitte",
+        "Squared Esports",
+        "GoldenGitte",
+        "OpTic Gaming",
+        "Copenhagen Flames",
+        "HEROIC",
+        "Team Falcons"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/dc/Copenhagen_Flames_2018_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e9/Team_Falcons_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "910",
+      "liquipedia_page": "910",
+      "vrs_rank": 9,
+      "vrs_team": "The MongolZ",
+      "country": "Mongolia",
+      "birth_date": "2002-07-05",
+      "team": "The MongolZ",
+      "roles": "AWP",
+      "image": "https://liquipedia.net/commons/images/7/7d/910_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Born in Mongolia",
+        "D13",
+        "Clutch Gaming",
+        "The MongolZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/2/21/D13_2018_allmode.png",
+        null,
+        "https://liquipedia.net/commons/images/2/2b/The_MongolZ_2024_03_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "bLitz",
+      "liquipedia_page": "BLitz",
+      "vrs_rank": 9,
+      "vrs_team": "The MongolZ",
+      "country": "Mongolia",
+      "birth_date": "2001-06-26",
+      "team": "The MongolZ",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/9/96/BLitz_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Checkmate (Mongolian team)",
+        "IHC Esports",
+        "The MongolZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/ff/Checkmate_2021_lightmode_full.png",
+        "https://liquipedia.net/commons/images/9/9a/IHC_ESPORTS_allmode_full.png",
+        "https://liquipedia.net/commons/images/2/2b/The_MongolZ_2024_03_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "cobrazera",
+      "liquipedia_page": "Cobrazera",
+      "vrs_rank": 9,
+      "vrs_team": "The MongolZ",
+      "country": "Mongolia",
+      "birth_date": "2005-08-03",
+      "team": "The MongolZ",
+      "roles": "rifler",
+      "image": "https://liquipedia.net/commons/images/6/67/Cobrazera_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "The QUBE Esports",
+        "The Huns Esports",
+        "The MongolZ"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/3/35/The_Huns_Esports_2025_allmode.png",
+        "https://liquipedia.net/commons/images/2/2b/The_MongolZ_2024_03_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "nin9",
+      "liquipedia_page": "Nin9",
+      "vrs_rank": 9,
+      "vrs_team": "The MongolZ",
+      "country": "Mongolia",
+      "birth_date": "1998-04-03",
+      "team": "The MongolZ",
+      "roles": "igl,awp",
+      "image": "https://liquipedia.net/commons/images/a/af/Nin9_at_IEM_Beijing_2026.jpg",
+      "team_history": [
+        "Born in Mongolia",
+        "The MongolZ",
+        "Storm Rider",
+        "ex-Storm Rider",
+        "Mazaalai",
+        "AUGUST",
+        "TIGER",
+        "Team Renewal",
+        "Checkmate (Mongolian team)",
+        "IHC Esports",
+        "Team NKT",
+        "The Huns Esports",
+        "The MongolZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/df/Team_NKT_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/3/35/The_Huns_Esports_2025_allmode.png",
+        "https://liquipedia.net/commons/images/2/2b/The_MongolZ_2024_03_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Techno",
+      "liquipedia_page": "Techno4K",
+      "vrs_rank": 9,
+      "vrs_team": "The MongolZ",
+      "country": "Mongolia",
+      "birth_date": "2005-05-20",
+      "team": "The MongolZ",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/d/d9/Techno4K_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Checkmate (Mongolian team)",
+        "IHC Esports",
+        "The MongolZ"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/ff/Checkmate_2021_lightmode_full.png",
+        "https://liquipedia.net/commons/images/9/9a/IHC_ESPORTS_allmode_full.png",
+        "https://liquipedia.net/commons/images/2/2b/The_MongolZ_2024_03_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "dem0n",
+      "liquipedia_page": "Dem0n",
+      "vrs_rank": 10,
+      "vrs_team": "FUT",
+      "country": "Ukraine",
+      "birth_date": "2007-10-02",
+      "team": "FUT Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/3a/Dem0n_at_BLAST_Rivals_Spring_2026.jpg",
+      "team_history": [
+        "Natus Vincere Youth",
+        "Natus Vincere Junior",
+        "Natus Vincere Youth",
+        "Natus Vincere Junior",
+        "FUT Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/9/90/Futbolist_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "dziugss",
+      "liquipedia_page": "Dziugss",
+      "vrs_rank": 10,
+      "vrs_team": "FUT",
+      "country": "Lithuania",
+      "birth_date": "2008-09-12",
+      "team": "FUT Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/9/9a/Dziugss_at_BLAST_Rivals_Spring_2026.jpg",
+      "team_history": [
+        "Born in Lithuania",
+        "Grindas",
+        "Natus Vincere Youth",
+        "Natus Vincere Junior",
+        "FUT Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/9/90/Futbolist_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Krabeni",
+      "liquipedia_page": "Krabeni",
+      "vrs_rank": 10,
+      "vrs_team": "FUT",
+      "country": "Kosovo",
+      "birth_date": "2005-04-07",
+      "team": "FUT Esports",
+      "roles": "igl",
+      "image": "https://liquipedia.net/commons/images/b/b6/Krabeni_at_BLAST_Rivals_Spring_2026.jpg",
+      "team_history": [
+        "Reveal International",
+        "Team BLINK",
+        "KS-",
+        "Natus Vincere Junior",
+        "FUT Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/86/ILLYRIANS_2023_allmode.png",
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/9/90/Futbolist_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "SunPayus",
+      "liquipedia_page": "SunPayus",
+      "vrs_rank": 10,
+      "vrs_team": "FUT",
+      "country": "Spain",
+      "birth_date": "1998-11-19",
+      "team": "FUT Esports",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/c/c6/SunPayus_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Myrtia Wolves Blue",
+        "Tenerife Titans",
+        "KPI Gaming",
+        "Wygers",
+        "Caronte Gaming",
+        "Iberian Family",
+        "Movistar Riders",
+        "ENCE",
+        "Team Falcons",
+        "HEROIC",
+        "G2 Esports",
+        "FUT Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/9/90/Futbolist_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "xfl0ud",
+      "liquipedia_page": "Xfl0ud",
+      "vrs_rank": 10,
+      "vrs_team": "FUT",
+      "country": "Turkey",
+      "birth_date": "2002-12-23",
+      "team": "FUT Esports",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/7/79/Xfl0ud_at_Esports_World_Cup_2026.jpg",
+      "team_history": [
+        "Zoom Gaming",
+        "Sangal Esports",
+        "Arena Bulls",
+        "BocaBoston",
+        "9INE",
+        "Eternal Fire",
+        "Project G",
+        "Sangal Esports",
+        "HEROIC",
+        "FUT Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/7/7a/Sangal_Esports_2020_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/9/90/Futbolist_2021_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "HeavyGod",
+      "liquipedia_page": "HeavyGod",
+      "vrs_rank": 11,
+      "vrs_team": "G2",
+      "country": "Israel",
+      "birth_date": "2002-07-24",
+      "team": "G2 Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/e/e1/HeavyGod_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "MAESTRO",
+        "Tycoons",
+        "DREAM Gaming",
+        "Budapest Five",
+        "Websterz",
+        "Iron Branch",
+        "Endpoint",
+        "OG",
+        "Cloud9",
+        "G2 Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/a/a2/Cloud9_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "huNter-",
+      "liquipedia_page": "HuNter-",
+      "vrs_rank": 11,
+      "vrs_team": "G2",
+      "country": "Bosnia and Herzegovina",
+      "birth_date": "1996-01-03",
+      "team": "G2 Esports",
+      "roles": "igl,lurk",
+      "image": "https://liquipedia.net/commons/images/5/52/HuNter-_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "GamePub",
+        "iNation",
+        "Binary Dragons",
+        "Valiance",
+        "CR4ZY",
+        "G2 Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c0/CR4ZY_allmode.png",
+        "https://liquipedia.net/commons/images/c/c0/CR4ZY_allmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "MATYS",
+      "liquipedia_page": "Matys",
+      "vrs_rank": 11,
+      "vrs_team": "G2",
+      "country": "Slovakia",
+      "birth_date": "2002-04-21",
+      "team": "G2 Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/d/d0/Matys_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Team Gravity",
+        "DEFEATERS",
+        "BRUTE",
+        "ENTERPRISE esports",
+        "Team Sampi",
+        "Fnatic",
+        "G2 Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/1/13/Team_Sampi_2023_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "NertZ",
+      "liquipedia_page": "NertZ",
+      "vrs_rank": 11,
+      "vrs_team": "G2",
+      "country": "Israel",
+      "birth_date": "1999-07-12",
+      "team": "G2 Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/b/b4/NertZ_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "uniquestars",
+        "STORMAKERS",
+        "uniquestars",
+        "AOT",
+        "Uniquestars",
+        "NOM-Gaming",
+        "Team Finest",
+        "Adaptation",
+        "Team Finest",
+        "Endpoint",
+        "ENCE",
+        "HEROIC",
+        "Team Liquid",
+        "G2 Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "r1nkle",
+      "liquipedia_page": "R1nkle",
+      "vrs_rank": 11,
+      "vrs_team": "G2",
+      "country": "Ukraine",
+      "birth_date": "2004-10-27",
+      "team": "G2 Esports",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/2/23/R1nkle_at_BLAST_Open_Fall_2026.jpg",
+      "team_history": [
+        "5balls",
+        "Marlian eSports",
+        "ex-Marlian eSports",
+        "B8",
+        "Ninjas in Pyjamas",
+        "G2 Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "KaiR0N-",
+      "liquipedia_page": "KaiR0N-",
+      "vrs_rank": 12,
+      "vrs_team": "Nemiga",
+      "country": "Russia",
+      "birth_date": "2004-01-31",
+      "team": "Nemiga Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/f/f8/KaiR0N-_at_Stake_Ranked_Episode_4.jpg",
+      "team_history": [
+        "Wolsung",
+        "ex-Ethereal",
+        "CrowCrowd",
+        "zxc",
+        "eClub Brugge",
+        "INDE IRAE",
+        "Aurora Gaming",
+        "Virtus.pro",
+        "BetBoom Team",
+        "P0RTUGAL",
+        "AMKAL ESPORTS",
+        "Nemiga Gaming"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/4a/AMKAL_ESPORTS_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "khaN",
+      "liquipedia_page": "KhaN",
+      "vrs_rank": 12,
+      "vrs_team": "Nemiga",
+      "country": "Kazakhstan",
+      "birth_date": "2003-10-13",
+      "team": "Nemiga Gaming",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/f/f7/KhaN_at_Stake_Ranked_Episode_4.jpg",
+      "team_history": [
+        "JESTE",
+        "Cube (Kazakh team)",
+        "Nemiga Gaming"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/0/03/CUBE_BY_SND_allmode.png",
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "robo",
+      "liquipedia_page": "Robo",
+      "vrs_rank": 12,
+      "vrs_team": "Nemiga",
+      "country": "Russia",
+      "birth_date": "2006-03-10",
+      "team": "Nemiga Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/6/6b/Robo_at_Stake_Ranked_Episode_4.jpg",
+      "team_history": [
+        "POLET",
+        "Team Spirit Academy",
+        "ex-RUBY",
+        "Nemiga Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        null,
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "syph0",
+      "liquipedia_page": "SYPH0",
+      "vrs_rank": 12,
+      "vrs_team": "Nemiga",
+      "country": "Kazakhstan",
+      "birth_date": "2008-07-12",
+      "team": "Nemiga Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/8/8d/SYPH0_at_Stake_Ranked_Episode_4.jpg",
+      "team_history": [
+        "Cube (Kazakh team)",
+        "Team Spirit Academy",
+        "Nemiga Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/03/CUBE_BY_SND_allmode.png",
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Xant3r",
+      "liquipedia_page": "Xant3r",
+      "vrs_rank": 12,
+      "vrs_team": "Nemiga",
+      "country": "Russia",
+      "birth_date": "2004-03-15",
+      "team": "Nemiga",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/2/28/Xant3r_at_Stake_Ranked_Episode_4.jpg",
+      "team_history": [
+        "GMT eSports",
+        "IN.GAME",
+        "Trident Clan",
+        "Insilio",
+        "Nemiga Gaming",
+        "TDK",
+        "Nemiga Gaming",
+        "Nemiga"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png",
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "ArtFr0st",
+      "liquipedia_page": "ArtFr0st",
+      "vrs_rank": 13,
+      "vrs_team": "1win",
+      "country": "Russia",
+      "birth_date": "2001-11-27",
+      "team": "1w Team",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/8/8d/ArtFr0st_at_Esports_World_Cup_2026_LCQ.jpg",
+      "team_history": [
+        "PbI6aJIka",
+        "Meta4Pro",
+        "Team Spirit Academy",
+        "Team Spirit",
+        "PARIVISION",
+        "AMKAL ESPORTS",
+        "BetBoom Team",
+        "TDK",
+        "1w Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Ax1Le",
+      "liquipedia_page": "Ax1Le",
+      "vrs_rank": 13,
+      "vrs_team": "1win",
+      "country": "Russia",
+      "birth_date": "2002-04-29",
+      "team": "1w Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/a/a9/Ax1Le_at_ESL_Pro_League_S24.jpg",
+      "team_history": [
+        "5balls",
+        "Gambit Esports",
+        "Gambit Youngsters",
+        "Gambit Esports",
+        "Cloud9",
+        "BetBoom Team",
+        "TDK",
+        "1w Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5b/BetBoom_Team_2024_allmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "BELCHONOKK",
+      "liquipedia_page": "BELCHONOKK",
+      "vrs_rank": 13,
+      "vrs_team": "1win",
+      "country": "Russia",
+      "birth_date": "2004-01-14",
+      "team": "1w Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/e/ed/BELCHONOKK_at_ESL_Pro_League_S24.jpg",
+      "team_history": [
+        "Ethereal (Russian team)",
+        "Hard Legion Esports",
+        "CrowCrowd",
+        "zxc",
+        "Nemiga Gaming",
+        "PARIVISION",
+        "TDK",
+        "1w Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "fame",
+      "liquipedia_page": "Fame",
+      "vrs_rank": 13,
+      "vrs_team": "1win",
+      "country": "Russia",
+      "birth_date": "2003-03-03",
+      "team": "1w Team",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/c5/Fame_at_Esports_World_Cup_2026_LCQ.jpg",
+      "team_history": [
+        "S-Gaming",
+        "K23",
+        "Virtus.pro",
+        "K27",
+        "TDK",
+        "1w Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c0/K27_allmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "nafany",
+      "liquipedia_page": "Nafany",
+      "vrs_rank": 13,
+      "vrs_team": "1win",
+      "country": "Russia",
+      "birth_date": "2001-06-15",
+      "team": "1w Team",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/a/ad/Nafany_at_ESL_Pro_League_S24.jpg",
+      "team_history": [
+        "FLuffy Gangsters",
+        "Vyalie Pitoni",
+        "Gambit Youngsters",
+        "Gambit Esports",
+        "Cloud9",
+        "BetBoom Team",
+        "AMKAL ESPORTS",
+        "TDK",
+        "1w Team"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4a/AMKAL_ESPORTS_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/0/0c/TDK_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "adamb",
+      "liquipedia_page": "Adamb",
+      "vrs_rank": 14,
+      "vrs_team": "Ninjas in Pyjamas",
+      "country": "Sweden",
+      "birth_date": "2005-01-07",
+      "team": "Ninjas in Pyjamas",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/5/50/Adamb_at_Journey_Autumn_2026.jpg",
+      "team_history": [
+        "Fuz-Ion",
+        "WANDERSTAR",
+        "Lemondogs",
+        "Young Ninjas",
+        "Metizport",
+        "OG",
+        "Ninjas in Pyjamas"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/d9/Metizport_2025_allmode.png",
+        null,
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Krimbo",
+      "liquipedia_page": "Krimbo",
+      "vrs_rank": 14,
+      "vrs_team": "Ninjas in Pyjamas",
+      "country": "Germany",
+      "birth_date": "2002-09-26",
+      "team": "Ninjas in Pyjamas",
+      "roles": "lurk, igl",
+      "image": "https://liquipedia.net/commons/images/6/6e/Krimbo_at_Journey_Autumn_2026.jpg",
+      "team_history": [
+        "Planetkey Dynamics",
+        "EURONICS Gaming",
+        "Planetkey Dynamics",
+        "BIG Academy",
+        "ALTERNATE aTTaX",
+        "cowana Gaming",
+        "BIG Academy",
+        "BIG",
+        "Ninjas in Pyjamas"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "sjuush",
+      "liquipedia_page": "Sjuush",
+      "vrs_rank": 14,
+      "vrs_team": "Ninjas in Pyjamas",
+      "country": "Denmark",
+      "birth_date": "1999-01-03",
+      "team": "Ninjas in Pyjamas",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/5/52/Sjuush_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Ambush E-Sport",
+        "GoldenGitte",
+        "Squared Esports",
+        "GoldenGitte",
+        "Tricked Esport",
+        "MAD Lions",
+        "HEROIC",
+        "Ninjas in Pyjamas"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a9/MAD_Lions_2019_full_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "stavn",
+      "liquipedia_page": "Stavn",
+      "vrs_rank": 14,
+      "vrs_team": "Ninjas in Pyjamas",
+      "country": "Denmark",
+      "birth_date": "2002-03-26",
+      "team": "Ninjas in Pyjamas",
+      "roles": "rifle,awp",
+      "image": "https://liquipedia.net/commons/images/7/76/Stavn_at_CCT_Season_3_Global_Finals.jpg",
+      "team_history": [
+        "walkover",
+        "Fragsters",
+        "ex-Fragsters",
+        "Heroic",
+        "FunPlus Phoenix",
+        "Heroic",
+        "Astralis",
+        "Ninjas in Pyjamas"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "xKacpersky",
+      "liquipedia_page": "XKacpersky",
+      "vrs_rank": 14,
+      "vrs_team": "Ninjas in Pyjamas",
+      "country": "Poland",
+      "birth_date": "2006-10-22",
+      "team": "Ninjas in Pyjamas",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/0/06/XKacpersky_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Illusion Esports",
+        "Young Ninjas",
+        "ENCE",
+        "Ninjas in Pyjamas"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/ba/ENCE_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "FL1T",
+      "liquipedia_page": "FL1T",
+      "vrs_rank": 15,
+      "vrs_team": "PARIVISION",
+      "country": "Russia",
+      "birth_date": "2000-12-21",
+      "team": "PARIVISION",
+      "roles": "lurk",
+      "image": "https://liquipedia.net/commons/images/a/ab/FL1T_at_Esports_World_Cup_2026.jpg",
+      "team_history": [
+        "Quantum Bellator Fire",
+        "forZe",
+        "Virtus.pro",
+        "PARIVISION"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/9/99/FORZE_Esports_2023_february_full_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c0/Virtus.pro_2019_allmode.png",
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "HObbit",
+      "liquipedia_page": "HObbit",
+      "vrs_rank": 15,
+      "vrs_team": "PARIVISION",
+      "country": "Kazakhstan",
+      "birth_date": "1994-05-18",
+      "team": "PARIVISION",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/2/28/HObbit_at_ESL_Pro_League_S24.jpg",
+      "team_history": [
+        "PARTY",
+        "Tengri",
+        "Gambit Esports",
+        "HellRaisers",
+        "Winstrike Team",
+        "Gambit Youngsters",
+        "Gambit Esports",
+        "Cloud9",
+        "1win Team",
+        "PARIVISION"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a2/Cloud9_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/5/5c/1win_Team_2024_allmode.png",
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Jame",
+      "liquipedia_page": "Jame",
+      "vrs_rank": 15,
+      "vrs_team": "PARIVISION",
+      "country": "Russia",
+      "birth_date": "1998-08-23",
+      "team": "PARIVISION",
+      "roles": "igl,awp",
+      "image": "https://liquipedia.net/commons/images/3/32/Jame_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Hala Ares",
+        "Comanche",
+        "AVANGAR",
+        "Virtus.pro",
+        "PARIVISION"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/68/AVANGAR_2019_full_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c0/Virtus.pro_2019_allmode.png",
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "xiELO",
+      "liquipedia_page": "XiELO",
+      "vrs_rank": 15,
+      "vrs_team": "PARIVISION",
+      "country": "Russia",
+      "birth_date": "2006-01-28",
+      "team": "PARIVISION",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/f/f2/XiELO_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Natus Vincere Youth",
+        "Forward Gaming",
+        "GUN5 Esports",
+        "PARIVISION"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/42/GUN5_Esports_lightmode.png",
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "zweih",
+      "liquipedia_page": "Zweih",
+      "vrs_rank": 15,
+      "vrs_team": "PARIVISION",
+      "country": "Russia",
+      "birth_date": "2007-09-19",
+      "team": "PARIVISION",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/9/95/Zweih_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "HOTU Academy",
+        "VaselineWorms",
+        "POLET",
+        "VaselineWorms",
+        "Nemiga Gaming",
+        "Team Spirit",
+        "PARIVISION"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/53/Nemiga_Gaming_2020_red_full_allmode.png",
+        "https://liquipedia.net/commons/images/f/f2/Team_Spirit_2022_full_lightmode.png",
+        "https://liquipedia.net/commons/images/9/9d/PARIVISION_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "arT",
+      "liquipedia_page": "ArT",
+      "vrs_rank": 16,
+      "vrs_team": "Legacy",
+      "country": "Brazil",
+      "birth_date": "1996-03-27",
+      "team": "Legacy",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/a/ab/ArT_at_IEM_Rio_2026.jpg",
+      "team_history": [
+        "Rude Game",
+        "Hardknocks",
+        "KaBuM! IDM Gaming",
+        "Ilha da Macacada",
+        "En9my Team",
+        "INTZ eSports",
+        "FURIA Esports",
+        "Fluxo",
+        "Fluxo W7M",
+        "Legacy"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e3/Fluxo_lightmode.png",
+        null,
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "dumau",
+      "liquipedia_page": "Dumau",
+      "vrs_rank": 16,
+      "vrs_team": "Legacy",
+      "country": "Brazil",
+      "birth_date": "2003-11-09",
+      "team": "Legacy",
+      "roles": "rifle,awp",
+      "image": "https://liquipedia.net/commons/images/6/61/Dumau_at_IEM_Krakow_2026.jpg",
+      "team_history": [
+        "NO ORG",
+        "Evidence e-Sports",
+        "Imperial Esports",
+        "Yeah Gaming",
+        "GODSENT",
+        "00 Nation",
+        "Fake Natty",
+        "Legacy"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/02/00_Nation_2023_allmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "latto",
+      "liquipedia_page": "Latto",
+      "vrs_rank": 16,
+      "vrs_team": "Legacy",
+      "country": "Brazil",
+      "birth_date": "2002-12-21",
+      "team": "Legacy",
+      "roles": "rifle,awp",
+      "image": "https://liquipedia.net/commons/images/b/b6/Latto_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "segura o bone",
+        "Falkol e-Sports",
+        "RED Canids",
+        "GODSENT",
+        "00 Nation",
+        "Fake Natty",
+        "Legacy"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/02/00_Nation_2023_allmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "n1ssim",
+      "liquipedia_page": "N1ssim",
+      "vrs_rank": 16,
+      "vrs_team": "Legacy",
+      "country": "Brazil",
+      "birth_date": "2001-04-27",
+      "team": "Legacy",
+      "roles": "Rifler",
+      "image": "https://liquipedia.net/commons/images/0/01/N1ssim_at_IEM_Rio_2026.jpg",
+      "team_history": [
+        "SkullZ Gaming",
+        "FURIA Academy",
+        "Case Esports",
+        "Los Grandes",
+        "Sharks Esports",
+        "Flamengo Esports",
+        "paiN Gaming",
+        "Legacy"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/b8/Flamengo_Esports_2022_allmode_full.png",
+        "https://liquipedia.net/commons/images/6/6f/PaiN_Gaming_2023_lightmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "try",
+      "liquipedia_page": "Try",
+      "vrs_rank": 16,
+      "vrs_team": "Legacy",
+      "country": "Argentina",
+      "birth_date": "2004-09-23",
+      "team": "Legacy",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/c/c8/Try_at_BLAST_Open_Fall_2026.jpg",
+      "team_history": [
+        "Maycam Evolve Gaming",
+        "9z Academy",
+        "9z Team",
+        "00 Nation",
+        "9z Team",
+        "Imperial Esports",
+        "Passion UA",
+        "Legacy"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/82/Imperial_Esports_2025_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "phzy",
+      "liquipedia_page": "Phzy",
+      "vrs_rank": 17,
+      "vrs_team": "Astralis",
+      "country": "Sweden",
+      "birth_date": "2002-09-24",
+      "team": "Astralis",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/5/50/Phzy_at_IEM_Krak%C3%B3w_2026.jpg",
+      "team_history": [
+        "Singularity Academy.se",
+        "CounterPoint",
+        "9INE",
+        "Team Divine",
+        "Team Down2Earth",
+        "Young Ninjas",
+        "Sangal Esports",
+        "Rare Atom",
+        "Wildcard",
+        "9INE",
+        "Wildcard",
+        "9INE",
+        "Astralis"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/40/Wildcard_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c9/9INE_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "ryu",
+      "liquipedia_page": "Ryu",
+      "vrs_rank": 17,
+      "vrs_team": "Astralis",
+      "country": "United States",
+      "birth_date": "1985-08-14",
+      "team": "Astralis",
+      "roles": "coach",
+      "image": "https://liquipedia.net/commons/images/0/07/Ryu_at_DH_Montreal_2017.jpg",
+      "team_history": [
+        "Tempo Gaming",
+        "Enemy",
+        "Selfless Gaming",
+        "Counter Logic Gaming",
+        "Renegades",
+        "Astralis"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/86/CLG-logo.png",
+        "https://liquipedia.net/commons/images/5/5f/Renegades_2019_full_allmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "siuhy",
+      "liquipedia_page": "Siuhy",
+      "vrs_rank": 17,
+      "vrs_team": "Astralis",
+      "country": "Poland",
+      "birth_date": "2002-08-26",
+      "team": "Astralis",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/9/93/Siuhy_at_Stake_Ranked_Episode_5.jpg",
+      "team_history": [
+        "Izako Boars",
+        "MOUZ NXT",
+        "GamerLegion",
+        "MOUZ",
+        "Team Liquid",
+        "Astralis"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Staehr",
+      "liquipedia_page": "Staehr",
+      "vrs_rank": 17,
+      "vrs_team": "Astralis",
+      "country": "Denmark",
+      "birth_date": "2004-07-19",
+      "team": "Astralis",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/36/Staehr_at_BLAST_Rivals_Spring_2026.jpg",
+      "team_history": [
+        "Jyderup Enigma",
+        "Quantum Bellator Fire",
+        "ex-Quantum Bellator Fire",
+        "OPAA Gaming",
+        "Sprout",
+        "Astralis"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/6/67/Sprout_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "device",
+      "liquipedia_page": "Dev1ce",
+      "vrs_rank": 18,
+      "vrs_team": "100 Thieves",
+      "country": "Denmark",
+      "birth_date": "1995-09-08",
+      "team": "100 Thieves",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/0/05/Dev1ce_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "Copenhagen Wolves",
+        "über G33KZ",
+        "Team Dignitas",
+        "Team SoloMid",
+        "? (Danish team)",
+        "Astralis",
+        "Ninjas in Pyjamas",
+        "Astralis",
+        "100 Thieves"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/100_Thieves_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Gizmy",
+      "liquipedia_page": "Gizmy",
+      "vrs_rank": 18,
+      "vrs_team": "100 Thieves",
+      "country": "United Kingdom",
+      "birth_date": "2004-02-20",
+      "team": "100 Thieves",
+      "roles": "igl,rifler",
+      "image": "https://liquipedia.net/commons/images/1/19/Gizmy_at_Stake_Pulse_Beat_II.jpg",
+      "team_history": [
+        "Lucent Esports",
+        "Heaven and Hell Esports",
+        "FAMBIT",
+        "EKO Esports",
+        "SOS",
+        "Viperio",
+        "The Prodigies",
+        "Monte Gen",
+        "Monte",
+        "Monte Gen",
+        "Monte",
+        "100 Thieves"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/8e/Monte_Gen_allmode.png",
+        "https://liquipedia.net/commons/images/2/22/Monte_2022_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/100_Thieves_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "poiii",
+      "liquipedia_page": "Poiii",
+      "vrs_rank": 18,
+      "vrs_team": "100 Thieves",
+      "country": "Sweden",
+      "birth_date": "2006-09-16",
+      "team": "100 Thieves",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/b/b9/Poiii_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "Curlews",
+        "Onliners5",
+        "Lilmix",
+        "EYEBALLERS",
+        "Alliance",
+        "100 Thieves"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/68/EYEBALLERS_2023_full_allmode.png",
+        "https://liquipedia.net/commons/images/a/a9/Alliance_2024_full_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/100_Thieves_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "rain",
+      "liquipedia_page": "Rain",
+      "vrs_rank": 18,
+      "vrs_team": "100 Thieves",
+      "country": "Norway",
+      "birth_date": "1994-08-27",
+      "team": "100 Thieves",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/b/bb/Rain_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "partyastronauts",
+        ".no",
+        "London Conspiracy",
+        "clutchIT.org",
+        "London Conspiracy",
+        "LGB eSports",
+        "Team Kinguin",
+        "G2 Esports",
+        "FaZe Clan",
+        "100 Thieves"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/0/04/FaZe_Esports_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/49/100_Thieves_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "sirah",
+      "liquipedia_page": "Sirah",
+      "vrs_rank": 18,
+      "vrs_team": "100 Thieves",
+      "country": "Denmark",
+      "birth_date": "2006-11-16",
+      "team": "100 Thieves",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/2/29/Sirah_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "Esimed Esports",
+        "Linx Legacy Vendetta",
+        "Prosapia Esport",
+        "MASONIC",
+        "MOUZ NXT",
+        "TSM",
+        "ECSTATIC",
+        "100 Thieves"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c8/TSM_2019_lightmode.png",
+        "https://liquipedia.net/commons/images/9/93/ECSTATIC_2023_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/100_Thieves_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "EliGE",
+      "liquipedia_page": "EliGE",
+      "vrs_rank": 19,
+      "vrs_team": "Liquid",
+      "country": "United States",
+      "birth_date": "1997-07-16",
+      "team": "Team Liquid",
+      "roles": "entryfragger",
+      "image": "https://liquipedia.net/commons/images/6/63/EliGE_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Team JusTus",
+        "SapphireKelownaDotCom",
+        "eLevate",
+        "Team Liquid",
+        "Complexity Gaming",
+        "FaZe Clan",
+        "Team Liquid"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c7/Complexity_2025_full_allmode.png",
+        "https://liquipedia.net/commons/images/0/04/FaZe_Esports_2026_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Jorko",
+      "liquipedia_page": "Jorko",
+      "vrs_rank": 19,
+      "vrs_team": "Liquid",
+      "country": "Bulgaria",
+      "birth_date": "2008-12-11",
+      "team": "Team Liquid",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/b/b8/Jorko_at_BLAST_Bounty_Summer_2026.jpg",
+      "team_history": [
+        "Crep Xtreme",
+        "Quixal",
+        "MOUZ NXT",
+        "Copenhagen Wolves (American organization)",
+        "FOKUS",
+        "Team Liquid"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/7/75/Copenhagen_Wolves_2012_allmode.png",
+        "https://liquipedia.net/commons/images/f/fa/FOKUS_full_allmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "JT",
+      "liquipedia_page": "JT",
+      "vrs_rank": 19,
+      "vrs_team": "Liquid",
+      "country": "South Africa",
+      "birth_date": "1999-04-09",
+      "team": "Team Liquid",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/1/13/JT_at_BLAST_Bounty_Summer_2026.jpg",
+      "team_history": [
+        "CarboN eSports",
+        "Bravado Gaming",
+        "Denial eSports",
+        "ATK",
+        "Cloud9",
+        "ex-Cloud9",
+        "Extra Salt",
+        "Complexity",
+        "Passion UA",
+        "Team Liquid"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c7/Complexity_2025_full_allmode.png",
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "malbsMd",
+      "liquipedia_page": "MalbsMd",
+      "vrs_rank": 19,
+      "vrs_team": "Liquid",
+      "country": "Guatemala",
+      "birth_date": "2002-10-17",
+      "team": "Team Liquid",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/d/d4/MalbsMd_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Team Jaguar",
+        "Geostorm",
+        "Team Jaguar",
+        "Forty Six and 2",
+        "FULL SEND",
+        "Infinity Esports",
+        "Team oNe eSports",
+        "00 Nation",
+        "Team oNe eSports",
+        "LOS",
+        "M80",
+        "G2 Esports",
+        "Team Liquid"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png",
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "NAF",
+      "liquipedia_page": "NAF",
+      "vrs_rank": 19,
+      "vrs_team": "Liquid",
+      "country": "Canada",
+      "birth_date": "1997-11-24",
+      "team": "Team Liquid",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/6/62/NAF_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "mouseSpaz",
+        "High Rollers Gaming",
+        "Denial eSports",
+        "LunatiK eSports",
+        "Denial eSports",
+        "Chill guys",
+        "Team Liquid",
+        "Luminosity Gaming",
+        "eLevate",
+        "Sponsorless",
+        "Conquest",
+        "OpTic Gaming",
+        "Renegades",
+        "Team Liquid"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/7/79/OpTic_Gaming_lightmode.png",
+        "https://liquipedia.net/commons/images/5/5f/Renegades_2019_full_allmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "blameF",
+      "liquipedia_page": "BlameF",
+      "vrs_rank": 20,
+      "vrs_team": "BIG",
+      "country": "Denmark",
+      "birth_date": "1997-06-10",
+      "team": "BIG",
+      "roles": "lurk,igl",
+      "image": "https://liquipedia.net/commons/images/4/4c/BlameF_at_Roman_Imperium_Cup_IV.jpg",
+      "team_history": [
+        "Aquiver eSports",
+        "Great Danes",
+        "Epsilon eSports",
+        "Heroic",
+        "Complexity Gaming",
+        "Astralis",
+        "Fnatic",
+        "BIG"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/b5/Astralis_2020_full_allmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "faveN",
+      "liquipedia_page": "FaveN",
+      "vrs_rank": 20,
+      "vrs_team": "BIG",
+      "country": "Germany",
+      "birth_date": "2000-02-08",
+      "team": "BIG",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/a/ab/FaveN_at_Roman_Imperium_Cup_IV.jpg",
+      "team_history": [
+        "FAB Games eSport",
+        "Mysterious Monkeys",
+        "WiseWizards",
+        "Playing Ducks",
+        "DIVIZON",
+        "EURONICS Gaming",
+        "Sprout",
+        "BIG",
+        "BLEED Esports",
+        "9INE",
+        "BIG"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/06/Bleed_Esports_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c9/9INE_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "gr1ks",
+      "liquipedia_page": "Gr1ks",
+      "vrs_rank": 20,
+      "vrs_team": "BIG",
+      "country": "Belarus",
+      "birth_date": "2005-10-24",
+      "team": "BIG",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/4/4f/Gr1ks_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "Zorka",
+        "Nemiga Academy",
+        "Aurora Young Blud",
+        "Aurora Gaming",
+        "Astrum",
+        "HEROIC",
+        "GUN5 Esports",
+        "BIG"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/GUN5_Esports_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "JDC",
+      "liquipedia_page": "JDC",
+      "vrs_rank": 20,
+      "vrs_team": "BIG",
+      "country": "Germany",
+      "birth_date": "2000-04-07",
+      "team": "BIG",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/7/76/JDC_at_CCT_Season_3_Global_Finals.jpg",
+      "team_history": [
+        "BLUEJAYS",
+        "Team Monarchs",
+        "PANTHERS Gaming",
+        "Team Monarchs",
+        "PANTHERS Gaming",
+        "expert eSport",
+        "Unicorns of Love",
+        "MOUZ NXT",
+        "MOUZ",
+        "00 Nation",
+        "BIG"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/0/02/00_Nation_2023_allmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "tabseN",
+      "liquipedia_page": "TabseN",
+      "vrs_rank": 20,
+      "vrs_team": "BIG",
+      "country": "Germany",
+      "birth_date": "1995-04-05",
+      "team": "BIG",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/5/5e/TabseN_at_CCT_Season_3_Global_Finals.jpg",
+      "team_history": [
+        "DkH Multigaming",
+        "Karont3 e-Sports Club",
+        "dotpiXels e.V.",
+        "Team Server-Forge",
+        "Team jbree",
+        "n!faculty",
+        "Playing Ducks",
+        "Wild-Play e.V.",
+        "Death.Energy",
+        "Playing Ducks",
+        "mousesports",
+        "Playing Ducks",
+        "PENTA Sports",
+        "NRG eSports",
+        "BIG"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/1/1f/PENTA_Sports_lightmode.png",
+        "https://liquipedia.net/commons/images/5/57/NRG_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "insani",
+      "liquipedia_page": "Insani",
+      "vrs_rank": 21,
+      "vrs_team": "MIBR",
+      "country": "Brazil",
+      "birth_date": "2004-04-25",
+      "team": "MIBR",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/5/58/Insani_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Blackhat Esports",
+        "RUSH Esports",
+        "MIBR Academy",
+        "MIBR"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/f/fc/MIBR_Academy_lightmode.png",
+        "https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "LNZ",
+      "liquipedia_page": "LNZ",
+      "vrs_rank": 21,
+      "vrs_team": "MIBR",
+      "country": "Sweden",
+      "birth_date": "2002-10-20",
+      "team": "MIBR",
+      "roles": "igl",
+      "image": "https://liquipedia.net/commons/images/e/e2/LNZ_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "CeX",
+        "Wind and Rain",
+        "Chetz Esports",
+        "nerdRage",
+        "Prima eSport",
+        "Young Ninjas",
+        "Sangal Esports",
+        "HEROIC",
+        "MIBR"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/7/7a/Sangal_Esports_2020_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "nqz",
+      "liquipedia_page": "Nqz",
+      "vrs_rank": 21,
+      "vrs_team": "MIBR",
+      "country": "Brazil",
+      "birth_date": "2005-01-18",
+      "team": "MIBR",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/f/fb/Nqz_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "team_history": [
+        "Alma Gaming",
+        "Soberano Team",
+        "E-Galo",
+        "DETONA Gaming",
+        "B4 Esports",
+        "9z Team",
+        "00 Nation",
+        "Fake Natty",
+        "Legacy",
+        "paiN Gaming",
+        "MIBR"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png",
+        "https://liquipedia.net/commons/images/6/6f/PaiN_Gaming_2023_lightmode.png",
+        "https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "tomaszin",
+      "liquipedia_page": "Tomaszin",
+      "vrs_rank": 21,
+      "vrs_team": "MIBR",
+      "country": "Argentina",
+      "birth_date": "2004-02-15",
+      "team": "MIBR",
+      "roles": "lurker",
+      "image": "https://liquipedia.net/commons/images/7/7c/Tomaszin_at_StarLadder_StarSeries_Fall_2026.jpg",
+      "team_history": [
+        "Huracan eSports",
+        "Hawks (Argentinian team)",
+        "ex-Holkattes",
+        "APE GANG",
+        "Boca Juniors Gaming",
+        "BESTIA",
+        "MIBR"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/69/Boca_Juniors_Gaming_jan_2022_full_allmode.png",
+        "https://liquipedia.net/commons/images/3/3b/BESTIA_full_lightmode.png",
+        "https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "venomzera",
+      "liquipedia_page": "Venomzera",
+      "vrs_rank": 21,
+      "vrs_team": "MIBR",
+      "country": "Brazil",
+      "birth_date": "2004-08-19",
+      "team": "MIBR",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/c0/Venomzera_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Bears Concept",
+        "Bears e-Sports",
+        "Young Gods",
+        "Paquetá Gaming",
+        "RED Canids",
+        "MIBR"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/0/07/Paquet%C3%A1_Gaming_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3b/Red_Canids_allmode.png",
+        "https://liquipedia.net/commons/images/8/85/MIBR_2018_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "cairne",
+      "liquipedia_page": "Cairne",
+      "vrs_rank": 22,
+      "vrs_team": "fnatic",
+      "country": "Ukraine",
+      "birth_date": "2002-10-25",
+      "team": "Fnatic",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/5/5e/Cairne_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "The glecs",
+        "DASH",
+        "TEAM NEXT LEVEL",
+        "Inner Circle Esports",
+        "Ninjas in Pyjamas",
+        "Fnatic"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c6/Inner_Circle_2025_allmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "fEAR",
+      "liquipedia_page": "Fear",
+      "vrs_rank": 22,
+      "vrs_team": "fnatic",
+      "country": "Ukraine",
+      "birth_date": "2000-11-20",
+      "team": "Fnatic",
+      "roles": "igl,rifler",
+      "image": "https://liquipedia.net/commons/images/0/0a/Fear_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "Natus Vincere Junior",
+        "Natus Vincere Youth",
+        "Natus Vincere Junior",
+        "The Witchers",
+        "Passion UA",
+        "Fnatic"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "jackasmo",
+      "liquipedia_page": "Jackasmo",
+      "vrs_rank": 22,
+      "vrs_team": "fnatic",
+      "country": "Ukraine",
+      "birth_date": "2007-05-28",
+      "team": "Fnatic",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/36/Jackasmo_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "Passion UA",
+        "Fnatic"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "jambo",
+      "liquipedia_page": "Jambo",
+      "vrs_rank": 22,
+      "vrs_team": "fnatic",
+      "country": "Ukraine",
+      "birth_date": "2004-10-14",
+      "team": "Fnatic",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/1/11/Jambo_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "The Witchers",
+        "Passion UA",
+        "Fnatic"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "mazay",
+      "liquipedia_page": "Mazay",
+      "vrs_rank": 22,
+      "vrs_team": "fnatic",
+      "country": "Ukraine",
+      "birth_date": "2008-10-30",
+      "team": "Fnatic",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/a/a6/Mazay_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "Permitta Academy",
+        "Sabre Esports",
+        "Team Spirit Academy Black",
+        "Team Spirit Academy",
+        "Fnatic"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/4f/Team_Spirit_Academy_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/1/10/Fnatic_2020_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "alex666",
+      "liquipedia_page": "Alex666",
+      "vrs_rank": 23,
+      "vrs_team": "B8",
+      "country": "Ukraine",
+      "birth_date": "2001-08-03",
+      "team": "B8",
+      "roles": "igl, rifle",
+      "image": "https://liquipedia.net/commons/images/2/26/Alex666_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "MAJESTY",
+        "HauntedFamily",
+        "Esports Club Kyiv",
+        "okura",
+        "HellRaisers",
+        "Cossacks",
+        "B8",
+        "MelBet Team",
+        "Betera Esports",
+        "B8"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/c/c3/Betera_2024_allmode.png",
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "esenthial",
+      "liquipedia_page": "Esenthial",
+      "vrs_rank": 23,
+      "vrs_team": "B8",
+      "country": "Ukraine",
+      "birth_date": "2006-02-26",
+      "team": "B8",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/b/bf/Esenthial_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "B8"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "kensizor",
+      "liquipedia_page": "Kensizor",
+      "vrs_rank": 23,
+      "vrs_team": "B8",
+      "country": "Ukraine",
+      "birth_date": "2006-02-02",
+      "team": "B8",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/4/4e/Kensizor_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Natus Vincere Youth",
+        "Iron Branch",
+        "IKLA",
+        "IKLA UA",
+        "ENEIDA",
+        "ex-ENEIDA",
+        "TBA.ECF",
+        "kONO.ECF",
+        "B8"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/b8/KONO.ECF_full_allmode.png",
+        "https://liquipedia.net/commons/images/b/b8/KONO.ECF_full_allmode.png",
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "npl",
+      "liquipedia_page": "Npl",
+      "vrs_rank": 23,
+      "vrs_team": "B8",
+      "country": "Ukraine",
+      "birth_date": "2005-07-21",
+      "team": "B8",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/b/ba/Npl_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Natus Vincere Junior",
+        "Natus Vincere",
+        "B8"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/df/Natus_Vincere_Junior_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/3/3f/Natus_Vincere_2021_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "s1zzi",
+      "liquipedia_page": "S1zzi",
+      "vrs_rank": 23,
+      "vrs_team": "B8",
+      "country": "Ukraine",
+      "birth_date": "2009-12-20",
+      "team": "B8",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/2/2c/S1zzi_at_BLAST_Open_Spring_2026.jpg",
+      "team_history": [
+        "Team Spirit Academy Black",
+        "B8"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/c/c6/B8_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Brollan",
+      "liquipedia_page": "Brollan",
+      "vrs_rank": 24,
+      "vrs_team": "HEROIC",
+      "country": "Sweden",
+      "birth_date": "2002-06-17",
+      "team": "HEROIC",
+      "roles": "igl,entry",
+      "image": "https://liquipedia.net/commons/images/c/c2/Brollan_at_Stake_Ranked_Episode_3.jpg",
+      "team_history": [
+        "passions",
+        "GODSENT",
+        "Red Reserve",
+        "Fnatic",
+        "Ninjas in Pyjamas",
+        "MOUZ",
+        "HEROIC"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Chr1zN",
+      "liquipedia_page": "Chr1zN",
+      "vrs_rank": 24,
+      "vrs_team": "HEROIC",
+      "country": "Denmark",
+      "birth_date": "2006-08-21",
+      "team": "HEROIC",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/a/a2/Chr1zN_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "Esimed Esports",
+        "Linx Legacy eSports",
+        "AGF Esport",
+        "MOUZ NXT",
+        "OG",
+        "HEROIC"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/a5/MOUZ_2021_full_allmode.png",
+        null,
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "MartinezSa",
+      "liquipedia_page": "Martinez",
+      "vrs_rank": 24,
+      "vrs_team": "HEROIC",
+      "country": "Spain",
+      "birth_date": "2001-01-29",
+      "team": "HEROIC",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/a/a8/Martinez_at_Stake_Ranked_Episode_3.jpg",
+      "team_history": [
+        "VELOX (Spanish team)",
+        "Movistar Riders",
+        "9z Team",
+        "Iberian Soul",
+        "Gentle Mates",
+        "HEROIC"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/bf/Iberian_Soul_allmode.png",
+        "https://liquipedia.net/commons/images/c/c0/Gentle_Mates_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "nilo",
+      "liquipedia_page": "Nilo",
+      "vrs_rank": 24,
+      "vrs_team": "HEROIC",
+      "country": "Sweden",
+      "birth_date": "2005-01-04",
+      "team": "HEROIC",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/a/a5/Nilo_at_Stake_Ranked_Episode_1.jpg",
+      "team_history": [
+        "Silencio Esports",
+        "GoBananas",
+        "flowskola",
+        "Young Ninjas",
+        "Metizport",
+        "HEROIC"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/d/d9/Metizport_2025_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "susp",
+      "liquipedia_page": "Susp",
+      "vrs_rank": 24,
+      "vrs_team": "HEROIC",
+      "country": "Sweden",
+      "birth_date": "2005-01-07",
+      "team": "HEROIC",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/e/e5/Susp_at_BLAST_Bounty_Winter_2026.jpg",
+      "team_history": [
+        "X-Gamer",
+        "Lemondogs",
+        "KTRL",
+        "Juggernauts",
+        "Budapest Five",
+        "00 Nation",
+        "Metizport",
+        "Wildcard",
+        "HEROIC"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/d9/Metizport_2025_allmode.png",
+        "https://liquipedia.net/commons/images/4/40/Wildcard_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "aliStair",
+      "liquipedia_page": "AliStair",
+      "vrs_rank": 25,
+      "vrs_team": "FlyQuest",
+      "country": "Australia",
+      "birth_date": "1998-04-07",
+      "team": "FlyQuest",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/1/19/AliStair_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Sentinel EC",
+        "VALOR",
+        "Corvidae",
+        "Team ASDF",
+        "Chiefs Esports Club",
+        "ORDER",
+        "Renegades",
+        "ORDER",
+        "Grayhound Gaming",
+        "Jeeves",
+        "FlyQuest",
+        "SemperFi Esports",
+        "THUNDERdOWNUNDER",
+        "FlyQuest"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/a/aa/SemperFI_Esports_allmode.png",
+        "https://liquipedia.net/commons/images/f/fd/Off_Chops_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "INS",
+      "liquipedia_page": "INS",
+      "vrs_rank": 25,
+      "vrs_team": "FlyQuest",
+      "country": "Australia",
+      "birth_date": "1998-09-22",
+      "team": "FlyQuest",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/6/60/INS_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Team STORM",
+        "Sudden Fear",
+        "Team STORM",
+        "Corvidae",
+        "Team ASDF",
+        "Chiefs Esports Club",
+        "Tainted Minds",
+        "ORDER",
+        "Grayhound Gaming",
+        "Renegades",
+        "ORDER",
+        "Grayhound Gaming",
+        "Jeeves",
+        "FlyQuest"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5a/Grayhound_Gaming_allmode.png",
+        null,
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "jks",
+      "liquipedia_page": "Jks",
+      "vrs_rank": 25,
+      "vrs_team": "FlyQuest",
+      "country": "Australia",
+      "birth_date": "1995-12-12",
+      "team": "FlyQuest",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/e/e9/Jks_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Team Exile5",
+        "Archaic eSports",
+        "Vox Eminor",
+        "Legion",
+        "Renegades",
+        "100 Thieves",
+        "Complexity Gaming",
+        "G2 Esports",
+        "Team Liquid",
+        "FlyQuest"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/2/27/G2_Esports_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/f/f5/Team_Liquid_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "nettik",
+      "liquipedia_page": "Nettik",
+      "vrs_rank": 25,
+      "vrs_team": "FlyQuest",
+      "country": "New Zealand",
+      "birth_date": "2003-07-30",
+      "team": "FlyQuest",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/b/bd/Nettik_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Jade (Australian team)",
+        "Incept eSports",
+        "madlikewizards",
+        "Rooster",
+        "Paradox Esports",
+        "Rooster",
+        "TALON",
+        "FlyQuest"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/3/3d/Rooster_allmode.png",
+        "https://liquipedia.net/commons/images/7/7c/Talon_Esports_2019_allmode.png",
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Vexite",
+      "liquipedia_page": "Vexite",
+      "vrs_rank": 25,
+      "vrs_team": "FlyQuest",
+      "country": "Australia",
+      "birth_date": "2004-09-05",
+      "team": "FlyQuest",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/b/ba/Vexite_at_IEM_Cologne_2026.jpg",
+      "team_history": [
+        "Summit Gaming",
+        "Dynasty Esports Club.Arising",
+        "LF 4 ORG",
+        "Exsto Gaming",
+        "Team Skyfire",
+        "ex-Team Skyfire",
+        "DINQ",
+        "Paradox Gaming",
+        "ex-Fighting 4 Freedom",
+        "Buckets",
+        "4 and a half men",
+        "VERTEX Esports Club",
+        "Chiefs Esports Club",
+        "ORDER",
+        "VERTEX Esports Club",
+        "ORDER",
+        "Grayhound Gaming",
+        "Jeeves",
+        "FlyQuest"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/5a/Grayhound_Gaming_allmode.png",
+        null,
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "jottAAA",
+      "liquipedia_page": "JottAAA",
+      "vrs_rank": 26,
+      "vrs_team": "Eternal Fire",
+      "country": "Turkey",
+      "birth_date": "2002-07-15",
+      "team": "Eternal Fire",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/7/77/JottAAA_at_Stake_Pulse_Beat_II.jpg",
+      "team_history": [
+        "Eternal Fire Academy",
+        "Sangal Esports",
+        "Eternal Fire",
+        "Aurora Gaming",
+        "Eternal Fire"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Kvem",
+      "liquipedia_page": "Kvem",
+      "vrs_rank": 26,
+      "vrs_team": "Eternal Fire",
+      "country": "Ukraine",
+      "birth_date": "2001-08-29",
+      "team": "Eternal Fire",
+      "roles": "rifler",
+      "image": "https://liquipedia.net/commons/images/4/45/Kvem_at_Esports_World_Cup_2026_LCQ.jpg",
+      "team_history": [
+        "Storm Wolves",
+        "Run or Die",
+        "Iron Branch",
+        "Esports Club Kyiv",
+        "IKLA",
+        "DRILLAS",
+        "Passion UA",
+        "Eternal Fire"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/49/Passion_UA_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "MisteM",
+      "liquipedia_page": "MisteM",
+      "vrs_rank": 26,
+      "vrs_team": "Eternal Fire",
+      "country": "South Africa",
+      "birth_date": "2001-11-09",
+      "team": "Eternal Fire",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/2/22/MisteM_at_Stake_Pulse_Beat_II.jpg",
+      "team_history": [
+        "Flipsid3 Tactics.za",
+        "Sinister5",
+        "Energy Esports",
+        "Sinister5",
+        "ATK",
+        "Limitless",
+        "Young Ninjas",
+        "Ninjas in Pyjamas",
+        "Young Ninjas",
+        "Eternal Fire"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/4/42/Ninjas_in_Pyjamas_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "regali",
+      "liquipedia_page": "Regali",
+      "vrs_rank": 26,
+      "vrs_team": "Eternal Fire",
+      "country": "Romania",
+      "birth_date": "2002-08-26",
+      "team": "Eternal Fire",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/0/00/Regali_at_Stake_Pulse_Beat_II.jpg",
+      "team_history": [
+        "GameAgents",
+        "Fnatic Rising",
+        "Fnatic",
+        "Fnatic Rising",
+        "Copenhagen Flames",
+        "OG",
+        "Entropiq",
+        "FlyQuest",
+        "Eternal Fire"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/f/f7/Entropiq_full_allmode.png",
+        "https://liquipedia.net/commons/images/b/b2/FlyQuest_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "soulfly",
+      "liquipedia_page": "Soulfly",
+      "vrs_rank": 26,
+      "vrs_team": "Eternal Fire",
+      "country": "Turkey",
+      "birth_date": "2004-06-16",
+      "team": "Eternal Fire",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/2/26/Soulfly_at_Stake_Pulse_Beat_II.jpg",
+      "team_history": [
+        "Şahangiller Espor",
+        "Sangal Esports",
+        "The Witchers",
+        "Fire Flux Esports",
+        "Aurora Gaming",
+        "Eternal Fire"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/b/b9/Fire_Flux_Esports_full_lightmode.png",
+        "https://liquipedia.net/commons/images/3/32/Aurora_Gaming_2025_full_allmode.png",
+        "https://liquipedia.net/commons/images/e/ec/Eternal_Fire_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "dwushka",
+      "liquipedia_page": "Dwushka",
+      "vrs_rank": 27,
+      "vrs_team": "HOTU",
+      "country": "Russia",
+      "birth_date": "2004-11-30",
+      "team": "HOTU",
+      "roles": "rifler",
+      "image": "https://liquipedia.net/commons/images/7/73/Dwushka_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "AVT Gaming",
+        "VP.Prodigy",
+        "FORZE Reload",
+        "Insilio",
+        "Bebop",
+        "HOTU"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/4/4e/Insilio_lightmode.png",
+        null,
+        "https://liquipedia.net/commons/images/6/62/HOTU_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "frontales",
+      "liquipedia_page": "Frontales",
+      "vrs_rank": 27,
+      "vrs_team": "HOTU",
+      "country": "Russia",
+      "birth_date": "2002-08-03",
+      "team": "HOTU",
+      "roles": "Awper",
+      "image": "https://liquipedia.net/commons/images/8/8d/Frontales_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "-72C",
+        "Hesta",
+        "HOTU"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/a/a9/Hesta_lightmode.png",
+        "https://liquipedia.net/commons/images/6/62/HOTU_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "kade0",
+      "liquipedia_page": "Kade0",
+      "vrs_rank": 27,
+      "vrs_team": "HOTU",
+      "country": "Kazakhstan",
+      "birth_date": "2000-01-07",
+      "team": "HOTU",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/35/Kade0_at_Stake_Pulse_Beat_I.jpg",
+      "team_history": [
+        "Se7en eSports",
+        "PORCHA eSports",
+        "OneWay eSports",
+        "AVANGAR Q",
+        "AVANGAR",
+        "Syman Gaming",
+        "K23",
+        "CrowCrowd",
+        "AVANGAR",
+        "Forward Gaming",
+        "HOTU",
+        "ALLINNERS",
+        "DEPO",
+        "HOTU"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/2/27/ALLINNERS_lightmode.png",
+        "https://liquipedia.net/commons/images/6/63/Depo_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/6/62/HOTU_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "mizu",
+      "liquipedia_page": "Mizu",
+      "vrs_rank": 27,
+      "vrs_team": "HOTU",
+      "country": "Australia",
+      "birth_date": "1995-03-13",
+      "team": "HOTU",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/33/Mizu_exile_5.jpeg",
+      "team_history": [
+        "Team Steelseries",
+        "Team Molotov",
+        "Animal Squad",
+        "Legacy Esports",
+        "Team Exile5",
+        "onestop",
+        "Alpha Sydney",
+        "Legacy Esports",
+        "Avant Garde",
+        "Avant Gaming",
+        "evicted",
+        "Animal Squad",
+        "HOTU"
+      ],
+      "team_images": [
+        null,
+        null,
+        "https://liquipedia.net/commons/images/6/62/HOTU_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "n0rb3r7",
+      "liquipedia_page": "N0rb3r7",
+      "vrs_rank": 27,
+      "vrs_team": "HOTU",
+      "country": "Russia",
+      "birth_date": "2001-03-11",
+      "team": "HOTU",
+      "roles": "support",
+      "image": "https://liquipedia.net/commons/images/6/6c/N0rb3r7_at_Roman_Imperium_Cup_V.jpg",
+      "team_history": [
+        "dAT Team",
+        "WINSIDE eSports",
+        "Winstrike Team",
+        "Syman Gaming",
+        "K23",
+        "Virtus.pro",
+        "HOTU"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/5/50/K23_2020_lightmode.png",
+        "https://liquipedia.net/commons/images/c/c0/Virtus.pro_2019_allmode.png",
+        "https://liquipedia.net/commons/images/6/62/HOTU_2022_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "JBa",
+      "liquipedia_page": "JBa",
+      "vrs_rank": 28,
+      "vrs_team": "M80",
+      "country": "United States",
+      "birth_date": "2004-06-10",
+      "team": "M80",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/4/49/JBa_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "G4NG",
+        "Levitate Esports",
+        "X13",
+        "Limitless",
+        "Forsaken (American team)",
+        "Wildcard",
+        "M80"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/4/40/Wildcard_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Lake",
+      "liquipedia_page": "Lake",
+      "vrs_rank": 28,
+      "vrs_team": "M80",
+      "country": "United States",
+      "birth_date": "2004-10-19",
+      "team": "M80",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/7/73/Lake_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "Snakes Den Gaming",
+        "Looking for Organization",
+        "Unjustified Gaming",
+        "Carpe Diem",
+        "M80"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/f/f4/Carpe_Diem_CS_2024_lightmode.png",
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "s1n",
+      "liquipedia_page": "S1n",
+      "vrs_rank": 28,
+      "vrs_team": "M80",
+      "country": "Germany",
+      "birth_date": "2002-03-18",
+      "team": "M80",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/3/3d/S1n_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "Team Vertex",
+        "CW Lions",
+        "Planetkey Dynamics",
+        "epikk esports",
+        "Berzerk",
+        "PENTA Sports",
+        "No Limit Gaming",
+        "BIG Academy",
+        "BIG",
+        "M80"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/8/80/BIG_2020_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "slaxz-",
+      "liquipedia_page": "Slaxz-",
+      "vrs_rank": 28,
+      "vrs_team": "M80",
+      "country": "Germany",
+      "birth_date": "1998-11-25",
+      "team": "M80",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/8/86/Slaxz-_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "Planetkey Dynamics Academy",
+        "Team Planetskinz",
+        "Planetkey Dynamics",
+        "AllTheStars",
+        "Planetkey Dynamics",
+        "Berzerk",
+        "ALTERNATE aTTaX",
+        "Sprout",
+        "ALTERNATE aTTaX",
+        "M80"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/67/Sprout_full_lightmode.png",
+        "https://liquipedia.net/commons/images/0/06/ALTERNATE_aTTaX_2020_allmode.png",
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Swisher",
+      "liquipedia_page": "Swisher",
+      "vrs_rank": 28,
+      "vrs_team": "M80",
+      "country": "United States",
+      "birth_date": "1998-09-17",
+      "team": "M80",
+      "roles": "entry",
+      "image": "https://liquipedia.net/commons/images/5/52/Swisher_at_IEM_Atlanta_2026.jpg",
+      "team_history": [
+        "Mentality Esports",
+        "Masked Esports",
+        "ex-Masked Esports",
+        "Zone Esports",
+        "ex-Zone Esports",
+        "Monstars",
+        "Peeker's Advantage",
+        "Monstars",
+        "Warriors International",
+        "ex-Warriors International",
+        "Yeah Gaming",
+        "ex-Chaos Esports Club",
+        "Bad News Bears",
+        "Orgless (American team)",
+        "ATK",
+        "M80"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/6/6b/ATK_2020_infobox.png",
+        "https://liquipedia.net/commons/images/5/55/M80_2023_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "beastik",
+      "liquipedia_page": "Beastik",
+      "vrs_rank": 29,
+      "vrs_team": "SINNERS",
+      "country": "Czech Republic",
+      "birth_date": "1998-01-05",
+      "team": "SINNERS Esports",
+      "roles": "igl,rifle",
+      "image": "https://liquipedia.net/commons/images/c/c9/Beastik_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "Iron Team Gaming",
+        "Authority Gaming",
+        "GUNRUNNERS",
+        "eEriness",
+        "GUNRUNNERS",
+        "Inside Games",
+        "Team Gravity",
+        "Dark Tigers",
+        "SINNERS Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/b/b4/Dark_Tigers_allmode.png",
+        "https://liquipedia.net/commons/images/0/09/SINNERS_Esports_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "kisserek",
+      "liquipedia_page": "Kisserek",
+      "vrs_rank": 29,
+      "vrs_team": "SINNERS",
+      "country": "Poland",
+      "birth_date": "2003-04-13",
+      "team": "SINNERS Esports",
+      "roles": "Rifler",
+      "image": "https://liquipedia.net/commons/images/1/18/Kisserek_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "GGP Clan",
+        "LODIS",
+        "PALOMA",
+        "Rebels Gaming",
+        "KOLESIE",
+        "SINNERS Esports"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/3/3a/Rebels_Gaming_2021_full_lightmode.png",
+        null,
+        "https://liquipedia.net/commons/images/0/09/SINNERS_Esports_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "MoDo",
+      "liquipedia_page": "MoDo",
+      "vrs_rank": 29,
+      "vrs_team": "SINNERS",
+      "country": "Romania",
+      "birth_date": "2003-06-01",
+      "team": "SINNERS Esports",
+      "roles": "AWP",
+      "image": "https://liquipedia.net/commons/images/f/fe/MoDo_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "OneTap Gaming",
+        "Nexus Gaming",
+        "TSM",
+        "OG",
+        "9INE",
+        "SINNERS Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/c/c9/9INE_2025_lightmode.png",
+        "https://liquipedia.net/commons/images/0/09/SINNERS_Esports_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "SHOCK",
+      "liquipedia_page": "SHOCK",
+      "vrs_rank": 29,
+      "vrs_team": "SINNERS",
+      "country": "Czech Republic",
+      "birth_date": "2000-10-29",
+      "team": "SINNERS Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/4/47/SHOCK_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "Dark Tigers",
+        "Team Universe",
+        "GUNRUNNERS",
+        "Eclot Gaming",
+        "Dark Tigers",
+        "GLAXY",
+        "Majestic Lions",
+        "eSuba",
+        "Team Gravity",
+        "eSuba",
+        "SINNERS Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/8/8f/ESuba_2021_full_lightmode.png",
+        "https://liquipedia.net/commons/images/0/09/SINNERS_Esports_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "stressarN",
+      "liquipedia_page": "StressarN",
+      "vrs_rank": 29,
+      "vrs_team": "SINNERS",
+      "country": "North Macedonia",
+      "birth_date": "2002-12-13",
+      "team": "SINNERS Esports",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/3/33/StressarN_at_Roman_Imperium_Cup_VII.jpg",
+      "team_history": [
+        "AIRLYA",
+        "SINNERS Esports"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/0/09/SINNERS_Esports_full_allmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "afro",
+      "liquipedia_page": "Afro",
+      "vrs_rank": 30,
+      "vrs_team": "Luminosity",
+      "country": "France",
+      "birth_date": "1999-06-11",
+      "team": "Luminosity Gaming",
+      "roles": "awp",
+      "image": "https://liquipedia.net/commons/images/3/3a/Afro_at_Roman_Imperium_Cup_VIII.jpg",
+      "team_history": [
+        "Team Mistral",
+        "Reflex Esport Club",
+        "APOLOGIS Esport",
+        "FiveG",
+        "Team LDLC",
+        "The Dice",
+        "Double Poney",
+        "HEET",
+        "Team LDLC",
+        "Fnatic",
+        "Persona Grata",
+        "Mercenaires",
+        "Monte",
+        "Luminosity Gaming"
+      ],
+      "team_images": [
+        null,
+        "https://liquipedia.net/commons/images/2/22/Monte_2022_allmode.png",
+        "https://liquipedia.net/commons/images/5/57/Luminosity_Gaming_2018_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "AZUWU",
+      "liquipedia_page": "AZUWU",
+      "vrs_rank": 30,
+      "vrs_team": "Luminosity",
+      "country": "United Kingdom",
+      "birth_date": "2003-11-05",
+      "team": "Luminosity Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/c/cf/AZUWU_at_Roman_Imperium_Cup_VIII.jpg",
+      "team_history": [
+        "Disconnect_Dz",
+        "Disconnect",
+        "Recognised Talent",
+        "AceFive",
+        "AVA Esports",
+        "ex-Heaven and Hell Esports",
+        "1PIN",
+        "Coalesce",
+        "Endpoint",
+        "SAW",
+        "Monte",
+        "Luminosity Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/d/d8/SAW_2023_full_lightmode.png",
+        "https://liquipedia.net/commons/images/2/22/Monte_2022_allmode.png",
+        "https://liquipedia.net/commons/images/5/57/Luminosity_Gaming_2018_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "lux",
+      "liquipedia_page": "Lux",
+      "vrs_rank": 30,
+      "vrs_team": "Luminosity",
+      "country": "Brazil",
+      "birth_date": "2002-04-18",
+      "team": "Luminosity Gaming",
+      "roles": "igl,rifler",
+      "image": "https://liquipedia.net/commons/images/c/c4/Lux_at_Roman_Imperium_Cup_VIII.jpg",
+      "team_history": [
+        "ex-Paquetá Gaming",
+        "DETONA Gaming",
+        "Cruzeiro Esports",
+        "Fluxo",
+        "paiN Gaming",
+        "Legacy",
+        "Luminosity Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/6/6f/PaiN_Gaming_2023_lightmode.png",
+        "https://liquipedia.net/commons/images/9/98/Legacy_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/57/Luminosity_Gaming_2018_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "Rainwaker",
+      "liquipedia_page": "Rainwaker",
+      "vrs_rank": 30,
+      "vrs_team": "Luminosity",
+      "country": "Bulgaria",
+      "birth_date": "2001-04-27",
+      "team": "Luminosity Gaming",
+      "roles": "lurk,support",
+      "image": "https://liquipedia.net/commons/images/5/59/Rainwaker_at_Roman_Imperium_Cup_VIII.jpg",
+      "team_history": [
+        "HEADSHOTBG",
+        "Toxic (Bulgarian team)",
+        "TDR Gaming",
+        "FATE Esports",
+        "SKADE",
+        "ex-SKADE",
+        "500",
+        "Team Liquid",
+        "500",
+        "Monte",
+        "Luminosity Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/9/97/500_Esports_2024_allmode.png",
+        "https://liquipedia.net/commons/images/2/22/Monte_2022_allmode.png",
+        "https://liquipedia.net/commons/images/5/57/Luminosity_Gaming_2018_full_lightmode.png"
+      ],
+      "is_eligible": true
+    },
+    {
+      "name": "yxngstxr",
+      "liquipedia_page": "Yxngstxr",
+      "vrs_rank": 30,
+      "vrs_team": "Luminosity",
+      "country": "Sweden",
+      "birth_date": "2004-10-22",
+      "team": "Luminosity Gaming",
+      "roles": "rifle",
+      "image": "https://liquipedia.net/commons/images/f/fa/Yxngstxr_at_Roman_Imperium_Cup_VIII.jpg",
+      "team_history": [
+        "Bitfix Gaming",
+        "Metizport",
+        "Sangal Esports",
+        "HEROIC",
+        "Luminosity Gaming"
+      ],
+      "team_images": [
+        "https://liquipedia.net/commons/images/7/7a/Sangal_Esports_2020_allmode.png",
+        "https://liquipedia.net/commons/images/e/e5/HEROIC_2024_full_lightmode.png",
+        "https://liquipedia.net/commons/images/5/57/Luminosity_Gaming_2018_full_lightmode.png"
+      ],
+      "is_eligible": true
+    }
+  ]
+}

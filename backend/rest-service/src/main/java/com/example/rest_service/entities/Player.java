@@ -33,6 +33,17 @@ public class Player {
     private Integer majors;
     private Integer top20;
 
+    @Column(name = "is_eligible", nullable = false, columnDefinition = "boolean default false")
+    private boolean eligible = false;
+
+    public boolean isEligible() {
+        return eligible;
+    }
+
+    public void setEligible(boolean eligible) {
+        this.eligible = eligible;
+    }
+
     public Long getId() {
         return id;
     }

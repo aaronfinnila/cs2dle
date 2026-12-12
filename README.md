@@ -36,7 +36,7 @@ This project is built as a fullstack application using React for the frontend, S
 ### Data Pipeline
 - **Scripting:** Python
 - **Source:** Player data is fetched from [Liquipedia](https://liquipedia.net/counterstrike/) using their MediaWiki API
-- **Additional Data:** Player ratings, highest top 20 placements, and majors won are gathered by hand from [HLTV](https://www.hltv.org) for the live version
+- **Additional Data:** Player ratings and majors won are gathered by hand from [HLTV](https://www.hltv.org). Historical Top 20 placements are updated from Wikipedia.
 - **Libraries:** `requests`, `mwparserfromhell`, `psycopg2`
 
 ## Getting Started
@@ -86,47 +86,48 @@ npm install
 npm run dev
 ```
 
-### 4. Data Population
-To populate the database with player data, use the provided Python script.
+### 4. Player Data Updates
 
-Navigate to the backend directory:
+Run the scripts in this order:
+
+1. **`python scripts/fetch_vrs.py`** fetches Valve's global Top 30 teams and rosters and saves them in **`vrs.json`**.
+2. **`python scripts/get_playerdata.py`** reads `vrs.json`, fetches those players' data from Liquipedia, and replaces **`playerdata.json`** only after the entire result passes validation. Failed or interrupted runs leave the previous file unchanged; errors are printed to the terminal, not stored in the output.
+3. **`python scripts/push_playerdata.py`** reads `playerdata.json` and pushes it to the **PostgreSQL database configured in `.env`**.
+
+Only the push script writes to the database.
+
+**Annual Top 20 update:** Run `python scripts/update_top20.py` to fetch the
+[annual HLTV lists on Wikipedia](https://en.wikipedia.org/wiki/HLTV#HLTV_Top_20_players)
+from **2013 onward** and immediately update each player's best placement
+(lowest number) in PostgreSQL using the same `.env` credentials. It changes only
+`top20`; players not found in the lists get **0**.
+Request/parsing failures abort before any database writes; database errors roll
+back the entire update. Known nickname differences can be added to `ALIASES` in the script.
+
+#### Setup
+
 ```bash
 cd backend/rest-service
-```
-
-#### Set up Python Virtual Environment
-Create and activate a virtual environment:
-```bash
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-```
-
-Install the required dependencies:
-```bash
 pip install requests mwparserfromhell python-dotenv psycopg2
+cp .env.example .env
 ```
 
-#### Configure the Script
-Before running the script, you need to:
+Fill in the empty database values in `.env` before running `push_playerdata.py`.
+Set `LIQUIPEDIA_CONTACT_EMAIL` in `.env` before running `get_playerdata.py`;
+this contact email is included in its Liquipedia User-Agent.
 
-1. **Add player names** to the `players` array at the top of `get_playerdata.py`. The script will fetch data for the players listed in this array.
-
-2. **Create a `.env` file** in the `backend/rest-service` directory with your database credentials:
-```env
-DB_NAME=cs2dle
-DB_USER=postgres
-DB_PASSWORD=yourpassword
-DB_HOST=localhost
-DB_PORT=5432
-```
-
-#### Run the Script
-Run the script (note: it respects Liquipedia's rate limits, so it may take some time):
-```bash
-python get_playerdata.py
-```
+`get_playerdata.py` follows [Liquipedia's API terms](https://liquipedia.net/api-terms-of-use), so it is quite slow. Liquipedia fetching waits at least 2 seconds between requests and 30 seconds between
+parse requests.
+It shows a single estimated-time-remaining line, updated after each player using the average time taken so far.
+Successful API responses are cached in `.liquipedia_cache.json` for 24 hours, including
+across failed or interrupted runs. Missing historical-team pages or team infoboxes
+produce a warning and a `null` team logo instead of failing the player's profile.
+Profile failures, access errors and rate limits are not treated as missing logos.
 
 ## License & Credits
 
 - **Data Source:** Player data is fetched from [Liquipedia Counter-Strike](https://liquipedia.net/counterstrike/) under the CC-BY-SA 3.0 license.
+- **Top 20 Source:** [Wikipedia's HLTV article](https://en.wikipedia.org/wiki/HLTV#HLTV_Top_20_players), under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Disclaimer:** This project is not affiliated with Valve Corporation or Counter-Strike 2.

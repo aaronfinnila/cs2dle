@@ -37,7 +37,7 @@ public class PlayerController {
 
     @GetMapping
     public Iterable<PlayerDto> getAllPlayers() {
-        return playerRepository.findAll()
+        return playerRepository.findByEligibleTrue()
             .stream()
             .map(playerMapper::toDto)
             .toList();

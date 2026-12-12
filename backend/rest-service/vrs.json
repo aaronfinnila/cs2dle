@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "ranking_source": "Valve Regional Standings",
+  "standings_date": "2026-12-07",
+  "source_url": "https://raw.githubusercontent.com/ValveSoftware/counter-strike_regional_standings/5b543948dac4603bf1609cdf3c3a99ae45b438a2/live/2026/standings_global_2026_12_07.md",
+  "fetched_at": "2026-12-12T12:01:42.610398+00:00",
+  "teams": [
+    {
+      "rank": 1,
+      "name": "MOUZ",
+      "players": [
+        {
+          "name": "PR",
+          "liquipedia_page": "PR"
+        },
+        {
+          "name": "Spinx",
+          "liquipedia_page": "Spinx"
+        },
+        {
+          "name": "torzsi",
+          "liquipedia_page": "torzsi"
+        },
+        {
+          "name": "xelex",
+          "liquipedia_page": "xelex"
+        },
+        {
+          "name": "xertioN",
+          "liquipedia_page": "xertioN"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "FURIA",
+      "players": [
+        {
+          "name": "FalleN",
+          "liquipedia_page": "FalleN"
+        },
+        {
+          "name": "KSCERATO",
+          "liquipedia_page": "KSCERATO"
+        },
+        {
+          "name": "molodoy",
+          "liquipedia_page": "molodoy"
+        },
+        {
+          "name": "YEKINDAR",
+          "liquipedia_page": "YEKINDAR"
+        },
+        {
+          "name": "yuurih",
+          "liquipedia_page": "yuurih"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "name": "Vitality",
+      "players": [
+        {
+          "name": "flameZ",
+          "liquipedia_page": "flameZ"
+        },
+        {
+          "name": "jL",
+          "liquipedia_page": "jL"
+        },
+        {
+          "name": "mezii",
+          "liquipedia_page": "mezii"
+        },
+        {
+          "name": "ropz",
+          "liquipedia_page": "ropz"
+        },
+        {
+          "name": "ZywOo",
+          "liquipedia_page": "ZywOo"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "BETBOOM",
+      "players": [
+        {
+          "name": "Boombl4",
+          "liquipedia_page": "Boombl4"
+        },
+        {
+          "name": "d1Ledez",
+          "liquipedia_page": "d1Ledez"
+        },
+        {
+          "name": "Magnojez",
+          "liquipedia_page": "Magnojez"
+        },
+        {
+          "name": "S1ren",
+          "liquipedia_page": "S1ren"
+        },
+        {
+          "name": "zorte",
+          "liquipedia_page": "zorte"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "name": "Spirit",
+      "players": [
+        {
+          "name": "donk",
+          "liquipedia_page": "donk"
+        },
+        {
+          "name": "magixx",
+          "liquipedia_page": "magixx"
+        },
+        {
+          "name": "sh1ro",
+          "liquipedia_page": "sh1ro"
+        },
+        {
+          "name": "tN1R",
+          "liquipedia_page": "tN1R"
+        },
+        {
+          "name": "zont1x",
+          "liquipedia_page": "zont1x"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "Aurora",
+      "players": [
+        {
+          "name": "Jimpphat",
+          "liquipedia_page": "Jimpphat"
+        },
+        {
+          "name": "kyxsan",
+          "liquipedia_page": "kyxsan"
+        },
+        {
+          "name": "Wicadia",
+          "liquipedia_page": "Wicadia"
+        },
+        {
+          "name": "woxic",
+          "liquipedia_page": "woxic"
+        },
+        {
+          "name": "XANTARES",
+          "liquipedia_page": "XANTARES"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "name": "Natus Vincere",
+      "players": [
+        {
+          "name": "Aleksib",
+          "liquipedia_page": "Aleksib"
+        },
+        {
+          "name": "b1t",
+          "liquipedia_page": "b1t"
+        },
+        {
+          "name": "iM",
+          "liquipedia_page": "iM"
+        },
+        {
+          "name": "makazze",
+          "liquipedia_page": "makazze"
+        },
+        {
+          "name": "w0nderful",
+          "liquipedia_page": "w0nderful"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "Falcons",
+      "players": [
+        {
+          "name": "karrigan",
+          "liquipedia_page": "karrigan"
+        },
+        {
+          "name": "kyousuke",
+          "liquipedia_page": "kyousuke"
+        },
+        {
+          "name": "m0NESY",
+          "liquipedia_page": "m0NESY"
+        },
+        {
+          "name": "NiKo",
+          "liquipedia_page": "NiKo"
+        },
+        {
+          "name": "TeSeS",
+          "liquipedia_page": "TeSeS"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "name": "The MongolZ",
+      "players": [
+        {
+          "name": "910",
+          "liquipedia_page": "910"
+        },
+        {
+          "name": "bLitz",
+          "liquipedia_page": "bLitz"
+        },
+        {
+          "name": "cobrazera",
+          "liquipedia_page": "cobrazera"
+        },
+        {
+          "name": "nin9",
+          "liquipedia_page": "nin9"
+        },
+        {
+          "name": "Techno",
+          "liquipedia_page": "Techno"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "name": "FUT",
+      "players": [
+        {
+          "name": "dem0n",
+          "liquipedia_page": "dem0n"
+        },
+        {
+          "name": "dziugss",
+          "liquipedia_page": "dziugss"
+        },
+        {
+          "name": "Krabeni",
+          "liquipedia_page": "Krabeni"
+        },
+        {
+          "name": "SunPayus",
+          "liquipedia_page": "SunPayus"
+        },
+        {
+          "name": "xfl0ud",
+          "liquipedia_page": "xfl0ud"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "name": "G2",
+      "players": [
+        {
+          "name": "HeavyGod",
+          "liquipedia_page": "HeavyGod"
+        },
+        {
+          "name": "huNter-",
+          "liquipedia_page": "huNter-"
+        },
+        {
+          "name": "MATYS",
+          "liquipedia_page": "Matys"
+        },
+        {
+          "name": "NertZ",
+          "liquipedia_page": "NertZ"
+        },
+        {
+          "name": "r1nkle",
+          "liquipedia_page": "r1nkle"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "name": "Nemiga",
+      "players": [
+        {
+          "name": "KaiR0N-",
+          "liquipedia_page": "KaiR0N-"
+        },
+        {
+          "name": "khaN",
+          "liquipedia_page": "khaN"
+        },
+        {
+          "name": "robo",
+          "liquipedia_page": "robo"
+        },
+        {
+          "name": "syph0",
+          "liquipedia_page": "syph0"
+        },
+        {
+          "name": "Xant3r",
+          "liquipedia_page": "Xant3r"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "name": "1win",
+      "players": [
+        {
+          "name": "ArtFr0st",
+          "liquipedia_page": "ArtFr0st"
+        },
+        {
+          "name": "Ax1Le",
+          "liquipedia_page": "Ax1Le"
+        },
+        {
+          "name": "BELCHONOKK",
+          "liquipedia_page": "BELCHONOKK"
+        },
+        {
+          "name": "fame",
+          "liquipedia_page": "fame"
+        },
+        {
+          "name": "nafany",
+          "liquipedia_page": "nafany"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "name": "Ninjas in Pyjamas",
+      "players": [
+        {
+          "name": "adamb",
+          "liquipedia_page": "adamb"
+        },
+        {
+          "name": "Krimbo",
+          "liquipedia_page": "Krimbo"
+        },
+        {
+          "name": "sjuush",
+          "liquipedia_page": "sjuush"
+        },
+        {
+          "name": "stavn",
+          "liquipedia_page": "stavn"
+        },
+        {
+          "name": "xKacpersky",
+          "liquipedia_page": "xKacpersky"
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "name": "PARIVISION",
+      "players": [
+        {
+          "name": "FL1T",
+          "liquipedia_page": "FL1T"
+        },
+        {
+          "name": "HObbit",
+          "liquipedia_page": "HObbit"
+        },
+        {
+          "name": "Jame",
+          "liquipedia_page": "Jame"
+        },
+        {
+          "name": "xiELO",
+          "liquipedia_page": "xiELO"
+        },
+        {
+          "name": "zweih",
+          "liquipedia_page": "zweih"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "name": "Legacy",
+      "players": [
+        {
+          "name": "arT",
+          "liquipedia_page": "arT"
+        },
+        {
+          "name": "dumau",
+          "liquipedia_page": "dumau"
+        },
+        {
+          "name": "latto",
+          "liquipedia_page": "latto"
+        },
+        {
+          "name": "n1ssim",
+          "liquipedia_page": "n1ssim"
+        },
+        {
+          "name": "try",
+          "liquipedia_page": "try"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "name": "Astralis",
+      "players": [
+        {
+          "name": "phzy",
+          "liquipedia_page": "phzy"
+        },
+        {
+          "name": "ryu",
+          "liquipedia_page": "ryu"
+        },
+        {
+          "name": "siuhy",
+          "liquipedia_page": "siuhy"
+        },
+        {
+          "name": "Staehr",
+          "liquipedia_page": "Staehr"
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "name": "100 Thieves",
+      "players": [
+        {
+          "name": "device",
+          "liquipedia_page": "device"
+        },
+        {
+          "name": "Gizmy",
+          "liquipedia_page": "Gizmy"
+        },
+        {
+          "name": "poiii",
+          "liquipedia_page": "poiii"
+        },
+        {
+          "name": "rain",
+          "liquipedia_page": "rain"
+        },
+        {
+          "name": "sirah",
+          "liquipedia_page": "sirah"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "name": "Liquid",
+      "players": [
+        {
+          "name": "EliGE",
+          "liquipedia_page": "EliGE"
+        },
+        {
+          "name": "Jorko",
+          "liquipedia_page": "Jorko"
+        },
+        {
+          "name": "JT",
+          "liquipedia_page": "JT"
+        },
+        {
+          "name": "malbsMd",
+          "liquipedia_page": "malbsMd"
+        },
+        {
+          "name": "NAF",
+          "liquipedia_page": "NAF"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "name": "BIG",
+      "players": [
+        {
+          "name": "blameF",
+          "liquipedia_page": "blameF"
+        },
+        {
+          "name": "faveN",
+          "liquipedia_page": "faveN"
+        },
+        {
+          "name": "gr1ks",
+          "liquipedia_page": "gr1ks"
+        },
+        {
+          "name": "JDC",
+          "liquipedia_page": "JDC"
+        },
+        {
+          "name": "tabseN",
+          "liquipedia_page": "tabseN"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "MIBR",
+      "players": [
+        {
+          "name": "insani",
+          "liquipedia_page": "insani"
+        },
+        {
+          "name": "LNZ",
+          "liquipedia_page": "LNZ"
+        },
+        {
+          "name": "nqz",
+          "liquipedia_page": "nqz"
+        },
+        {
+          "name": "tomaszin",
+          "liquipedia_page": "tomaszin"
+        },
+        {
+          "name": "venomzera",
+          "liquipedia_page": "venomzera"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "name": "fnatic",
+      "players": [
+        {
+          "name": "cairne",
+          "liquipedia_page": "cairne"
+        },
+        {
+          "name": "fEAR",
+          "liquipedia_page": "Fear"
+        },
+        {
+          "name": "jackasmo",
+          "liquipedia_page": "jackasmo"
+        },
+        {
+          "name": "jambo",
+          "liquipedia_page": "jambo"
+        },
+        {
+          "name": "mazay",
+          "liquipedia_page": "mazay"
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "name": "B8",
+      "players": [
+        {
+          "name": "alex666",
+          "liquipedia_page": "alex666"
+        },
+        {
+          "name": "esenthial",
+          "liquipedia_page": "esenthial"
+        },
+        {
+          "name": "kensizor",
+          "liquipedia_page": "kensizor"
+        },
+        {
+          "name": "npl",
+          "liquipedia_page": "npl"
+        },
+        {
+          "name": "s1zzi",
+          "liquipedia_page": "s1zzi"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "name": "HEROIC",
+      "players": [
+        {
+          "name": "Brollan",
+          "liquipedia_page": "Brollan"
+        },
+        {
+          "name": "Chr1zN",
+          "liquipedia_page": "Chr1zN"
+        },
+        {
+          "name": "MartinezSa",
+          "liquipedia_page": "MartinezSa"
+        },
+        {
+          "name": "nilo",
+          "liquipedia_page": "nilo"
+        },
+        {
+          "name": "susp",
+          "liquipedia_page": "susp"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "name": "FlyQuest",
+      "players": [
+        {
+          "name": "aliStair",
+          "liquipedia_page": "aliStair"
+        },
+        {
+          "name": "INS",
+          "liquipedia_page": "INS"
+        },
+        {
+          "name": "jks",
+          "liquipedia_page": "jks"
+        },
+        {
+          "name": "nettik",
+          "liquipedia_page": "nettik"
+        },
+        {
+          "name": "Vexite",
+          "liquipedia_page": "Vexite"
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "name": "Eternal Fire",
+      "players": [
+        {
+          "name": "jottAAA",
+          "liquipedia_page": "jottAAA"
+        },
+        {
+          "name": "Kvem",
+          "liquipedia_page": "Kvem"
+        },
+        {
+          "name": "MisteM",
+          "liquipedia_page": "MisteM"
+        },
+        {
+          "name": "regali",
+          "liquipedia_page": "regali"
+        },
+        {
+          "name": "soulfly",
+          "liquipedia_page": "soulfly"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "name": "HOTU",
+      "players": [
+        {
+          "name": "dwushka",
+          "liquipedia_page": "dwushka"
+        },
+        {
+          "name": "frontales",
+          "liquipedia_page": "frontales"
+        },
+        {
+          "name": "kade0",
+          "liquipedia_page": "kade0"
+        },
+        {
+          "name": "mizu",
+          "liquipedia_page": "mizu"
+        },
+        {
+          "name": "n0rb3r7",
+          "liquipedia_page": "n0rb3r7"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "name": "M80",
+      "players": [
+        {
+          "name": "JBa",
+          "liquipedia_page": "JBa"
+        },
+        {
+          "name": "Lake",
+          "liquipedia_page": "Lake"
+        },
+        {
+          "name": "s1n",
+          "liquipedia_page": "s1n"
+        },
+        {
+          "name": "slaxz-",
+          "liquipedia_page": "slaxz-"
+        },
+        {
+          "name": "Swisher",
+          "liquipedia_page": "Swisher"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "name": "SINNERS",
+      "players": [
+        {
+          "name": "beastik",
+          "liquipedia_page": "beastik"
+        },
+        {
+          "name": "kisserek",
+          "liquipedia_page": "kisserek"
+        },
+        {
+          "name": "MoDo",
+          "liquipedia_page": "MoDo"
+        },
+        {
+          "name": "SHOCK",
+          "liquipedia_page": "SHOCK"
+        },
+        {
+          "name": "stressarN",
+          "liquipedia_page": "stressarN"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "name": "Luminosity",
+      "players": [
+        {
+          "name": "afro",
+          "liquipedia_page": "afro"
+        },
+        {
+          "name": "AZUWU",
+          "liquipedia_page": "AZUWU"
+        },
+        {
+          "name": "lux",
+          "liquipedia_page": "lux"
+        },
+        {
+          "name": "Rainwaker",
+          "liquipedia_page": "Rainwaker"
+        },
+        {
+          "name": "yxngstxr",
+          "liquipedia_page": "yxngstxr"
+        }
+      ]
+    }
+  ]
+}

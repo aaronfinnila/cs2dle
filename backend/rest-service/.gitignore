@@ -35,3 +35,6 @@ build/
 .env
 .venv/
 player_data.json
+.liquipedia_cache.json
+*.json.tmp
+__pycache__/
