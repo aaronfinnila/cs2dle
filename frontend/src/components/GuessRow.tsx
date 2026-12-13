@@ -51,19 +51,19 @@ export const GuessRow = ({ guess, target, darkMode }: GuessRowProps) => {
     const guessAge = calculate_age(guess.birth_date);
 
     return (
-        <div className={`flex gap-2 mt-6 w-full max-w-7xl mx-auto items-center text-3xl h-40 transition-colors duration-300 min-w-max ${darkMode ? 'text-gray-900' : 'text-gray-900'}`}>
+        <div className={`guess-grid guess-row flex gap-2 mt-6 w-full max-w-7xl mx-auto items-center text-3xl h-40 transition-colors duration-300 min-w-max ${darkMode ? 'text-gray-900' : 'text-gray-900'}`}>
             <div className={`${getAnimClass(0)} w-72 shrink-0`}>
-                 <img className="h-40 w-72 object-fill" src={getPlayerImage(guess.id) || silhouette} onError={(e) => {e.currentTarget.src = silhouette}}/>
+                 <img className="guess-portrait h-40 w-72 object-fill" src={getPlayerImage(guess.id) || silhouette} onError={(e) => {e.currentTarget.src = silhouette}}/>
             </div>
             
-            <div className={`${getAnimClass(1)} w-24 h-full shrink-0`}>
+            <div className={`${getAnimClass(1)} guess-country w-24 h-full shrink-0`}>
                 <div className={`w-full h-full flex items-center justify-center shrink-0 ${guess.country === target.country ? "bg-green-300" : "bg-red-300"}`}>
                     {countryNameToFlag(guess.country)}
                 </div>
             </div>
 
-            <div className={`${getAnimClass(2)} w-48 h-full shrink-0`}>
-                <div className={`w-full h-full flex items-center justify-center shrink-0 truncate ${getRolesColor(guess.roles, target.roles)}`}>
+            <div className={`${getAnimClass(2)} w-24 h-full shrink-0`}>
+                <div className={`guess-role w-full h-full flex items-center justify-center shrink-0 truncate ${getRolesColor(guess.roles, target.roles)}`}>
                     {guess.roles.toLowerCase().replace(/rifler/g, "rifle").replace(/entryfragger/g, "entry").replace(/\s+/g, '')}
                 </div>
             </div>
@@ -77,7 +77,7 @@ export const GuessRow = ({ guess, target, darkMode }: GuessRowProps) => {
 
             <div className={`${getAnimClass(4)} w-48 h-full shrink-0`}>
                 <div className={`w-full h-full flex items-center justify-center shrink-0 ${getTeamColor(target.team_history, target.team, guess.team)}`}>
-                    <img className="max-h-32 max-w-[80%] object-contain" src={getTeamImage(guess.id, 1)} alt={guess.team} />
+                    <img className="guess-team-logo max-h-32 max-w-[80%] object-contain" src={getTeamImage(guess.id, 1)} alt={guess.team} />
                 </div>
             </div>
 

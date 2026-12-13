@@ -243,7 +243,7 @@ function App() {
             
             <div className={`space-y-6 ${darkMode ? 'text-gray-300' : 'text-gray-700'}`}>
               <p className="text-lg text-center">
-                Guess the mystery CS2 player! Each guess reveals more clues to help you find the correct answer. The mystery player is from a current top 30 team, based on HLTV rankings.
+                Guess the mystery CS2 player! Each guess reveals more clues to help you find the correct answer. The mystery player is from a current top 30 team, based on global VRS rankings.
               </p>
 
               <div className={`p-4 rounded-lg ${darkMode ? 'bg-gray-700' : 'bg-gray-100'}`}>
@@ -441,11 +441,11 @@ function App() {
         )}
       </div>
 
-        <div className={`flex justify-center flex-col overflow-x-auto overflow-y-hidden px-4 my-8 ${playerGuesses.length === 0 ? 'hidden' : ''}`}>
-          <div className={`flex gap-2 w-full max-w-7xl mx-auto items-center text-2xl font-bold text-center mb-2 transition-colors duration-300 min-w-max ${darkMode ? 'text-white' : 'text-gray-900'}`}>
+        <div className={`flex justify-center flex-col overflow-x-auto overflow-y-hidden px-2 sm:px-4 my-6 sm:my-8 ${playerGuesses.length === 0 ? 'hidden' : ''}`}>
+          <div className={`guess-grid guess-header flex gap-2 w-full max-w-7xl mx-auto items-center text-2xl font-bold text-center mb-2 transition-colors duration-300 min-w-max ${darkMode ? 'text-white' : 'text-gray-900'}`}>
             <div className="w-72 shrink-0"></div>
             <div className="w-24 shrink-0">{playerGuesses.length > 0 && '🌍'}</div>
-            <div className="w-48 shrink-0">{playerGuesses.length > 0 && 'Role'}</div>
+            <div className="w-24 shrink-0">{playerGuesses.length > 0 && 'Role'}</div>
             <div className="w-28 shrink-0">{playerGuesses.length > 0 && 'Rating'}</div>
             <div className="w-48 shrink-0">{playerGuesses.length > 0 && 'Team'}</div>
             <div className="w-28 shrink-0 flex justify-center">{playerGuesses.length > 0 && <Medal className="w-6 h-6 text-yellow-500" />}</div>
