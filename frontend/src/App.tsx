@@ -445,7 +445,7 @@ function App() {
           <div className={`guess-grid guess-header flex gap-2 w-full max-w-7xl mx-auto items-center text-2xl font-bold text-center mb-2 transition-colors duration-300 min-w-max ${darkMode ? 'text-white' : 'text-gray-900'}`}>
             <div className="w-72 shrink-0"></div>
             <div className="w-24 shrink-0">{playerGuesses.length > 0 && '🌍'}</div>
-            <div className="w-24 shrink-0">{playerGuesses.length > 0 && 'Role'}</div>
+            <div className="w-32 shrink-0">{playerGuesses.length > 0 && 'Role'}</div>
             <div className="w-28 shrink-0">{playerGuesses.length > 0 && 'Rating'}</div>
             <div className="w-48 shrink-0">{playerGuesses.length > 0 && 'Team'}</div>
             <div className="w-28 shrink-0 flex justify-center">{playerGuesses.length > 0 && <Medal className="w-6 h-6 text-yellow-500" />}</div>
